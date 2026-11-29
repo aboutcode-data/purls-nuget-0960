@@ -8,6 +8,7 @@
 - pkg:nuget/VirtoCommerce.Platform.Data.MySql@3.1007.23
 - pkg:nuget/VirtoCommerce.Platform.Data.MySql@3.1007.24
 - pkg:nuget/VirtoCommerce.Platform.Data.MySql@3.1007.29
+- pkg:nuget/VirtoCommerce.Platform.Data.MySql@3.1007.30
 - pkg:nuget/VirtoCommerce.Platform.Data.MySql@3.1007.5
 - pkg:nuget/VirtoCommerce.Platform.Data.MySql@3.1007.6
 - pkg:nuget/VirtoCommerce.Platform.Data.MySql@3.1011.0
@@ -24,6 +25,7 @@
 - pkg:nuget/VirtoCommerce.Platform.Data.MySql@3.1032.0
 - pkg:nuget/VirtoCommerce.Platform.Data.MySql@3.1033.0
 - pkg:nuget/VirtoCommerce.Platform.Data.MySql@3.1034.0
+- pkg:nuget/VirtoCommerce.Platform.Data.MySql@3.1039.22
 - pkg:nuget/VirtoCommerce.Platform.Data.MySql@3.1039.4
 - pkg:nuget/VirtoCommerce.Platform.Data.MySql@3.1039.7
 - pkg:nuget/VirtoCommerce.Platform.Data.MySql@3.1039.9
@@ -54,6 +56,7 @@
 - pkg:nuget/VirtoCommerce.Platform.Data.MySql@3.1097.0
 - pkg:nuget/VirtoCommerce.Platform.Data.MySql@3.1100.0-alpha.13467-vcst-6639-mcp-client-self-registration
 - pkg:nuget/VirtoCommerce.Platform.Data.MySql@3.1100.0-alpha.13475-vcst-6639-mcp-client-self-registration
+- pkg:nuget/VirtoCommerce.Platform.Data.MySql@3.1107.0
 - pkg:nuget/VirtoCommerce.Platform.Data.MySql@3.264.0
 - pkg:nuget/VirtoCommerce.Platform.Data.MySql@3.264.0-alpha.12523
 - pkg:nuget/VirtoCommerce.Platform.Data.MySql@3.264.1

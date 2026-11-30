@@ -11,6 +11,7 @@
 - pkg:nuget/Soenneker.Python.Util@11.0.508
 - pkg:nuget/Soenneker.Python.Util@11.0.513
 - pkg:nuget/Soenneker.Python.Util@11.0.518
+- pkg:nuget/Soenneker.Python.Util@11.0.520
 - pkg:nuget/Soenneker.Python.Util@3.0.1
 - pkg:nuget/Soenneker.Python.Util@3.0.10
 - pkg:nuget/Soenneker.Python.Util@3.0.11

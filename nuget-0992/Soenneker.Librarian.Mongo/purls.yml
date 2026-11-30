@@ -27,6 +27,7 @@
 - pkg:nuget/Soenneker.Librarian.Mongo@11.0.263
 - pkg:nuget/Soenneker.Librarian.Mongo@11.0.264
 - pkg:nuget/Soenneker.Librarian.Mongo@11.0.272
+- pkg:nuget/Soenneker.Librarian.Mongo@11.0.283
 - pkg:nuget/Soenneker.Librarian.Mongo@4.0.100
 - pkg:nuget/Soenneker.Librarian.Mongo@4.0.108
 - pkg:nuget/Soenneker.Librarian.Mongo@4.0.57

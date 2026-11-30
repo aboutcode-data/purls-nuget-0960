@@ -12,5 +12,6 @@
 - pkg:nuget/NetWasm.Hosting.Build@0.15.0
 - pkg:nuget/NetWasm.Hosting.Build@0.15.1
 - pkg:nuget/NetWasm.Hosting.Build@0.15.1-preview.2
+- pkg:nuget/NetWasm.Hosting.Build@0.16.0-preview.1
 - pkg:nuget/NetWasm.Hosting.Build@0.4.1
 - pkg:nuget/NetWasm.Hosting.Build@0.6.0-preview.1

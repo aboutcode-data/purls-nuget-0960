@@ -1,3 +1,6 @@
 - pkg:nuget/redb.Route.Sql@3.3.3
 - pkg:nuget/redb.Route.Sql@3.7.0
 - pkg:nuget/redb.Route.Sql@3.7.1
+- pkg:nuget/redb.Route.Sql@4.5.1
+- pkg:nuget/redb.Route.Sql@4.7.1
+- pkg:nuget/redb.Route.Sql@4.7.8

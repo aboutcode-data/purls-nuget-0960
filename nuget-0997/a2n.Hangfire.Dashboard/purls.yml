@@ -1,1 +1,6 @@
 - pkg:nuget/a2n.Hangfire.Dashboard@2.1.1-alpha
+- pkg:nuget/a2n.Hangfire.Dashboard@2.3.0
+- pkg:nuget/a2n.Hangfire.Dashboard@2.4.1
+- pkg:nuget/a2n.Hangfire.Dashboard@2.5.5
+- pkg:nuget/a2n.Hangfire.Dashboard@2.5.6
+- pkg:nuget/a2n.Hangfire.Dashboard@2.6.0-beta.2

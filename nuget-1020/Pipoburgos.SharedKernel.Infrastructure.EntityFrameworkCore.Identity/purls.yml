@@ -1,0 +1,2 @@
+- pkg:nuget/Pipoburgos.SharedKernel.Infrastructure.EntityFrameworkCore.Identity@10.0.14.2
+- pkg:nuget/Pipoburgos.SharedKernel.Infrastructure.EntityFrameworkCore.Identity@11.0.0.5

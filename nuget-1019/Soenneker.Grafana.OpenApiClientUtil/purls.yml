@@ -4,6 +4,8 @@
 - pkg:nuget/Soenneker.Grafana.OpenApiClientUtil@11.0.225
 - pkg:nuget/Soenneker.Grafana.OpenApiClientUtil@11.0.228
 - pkg:nuget/Soenneker.Grafana.OpenApiClientUtil@11.0.245
+- pkg:nuget/Soenneker.Grafana.OpenApiClientUtil@11.0.249
+- pkg:nuget/Soenneker.Grafana.OpenApiClientUtil@11.0.251
 - pkg:nuget/Soenneker.Grafana.OpenApiClientUtil@4.0.108
 - pkg:nuget/Soenneker.Grafana.OpenApiClientUtil@4.0.116
 - pkg:nuget/Soenneker.Grafana.OpenApiClientUtil@4.0.124

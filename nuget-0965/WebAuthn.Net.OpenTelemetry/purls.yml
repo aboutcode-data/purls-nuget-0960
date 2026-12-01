@@ -10,3 +10,4 @@
 - pkg:nuget/WebAuthn.Net.OpenTelemetry@1.3.2
 - pkg:nuget/WebAuthn.Net.OpenTelemetry@1.3.3
 - pkg:nuget/WebAuthn.Net.OpenTelemetry@1.3.4
+- pkg:nuget/WebAuthn.Net.OpenTelemetry@3.0.0

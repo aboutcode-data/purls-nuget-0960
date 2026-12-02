@@ -30,3 +30,5 @@
 - pkg:nuget/dotnet-setversion@3.0.0
 - pkg:nuget/dotnet-setversion@3.0.0-alpha0004
 - pkg:nuget/dotnet-setversion@3.1.0
+- pkg:nuget/dotnet-setversion@4.1.0
+- pkg:nuget/dotnet-setversion@4.1.0-rc.16

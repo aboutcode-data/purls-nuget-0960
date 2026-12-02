@@ -14,6 +14,7 @@
 - pkg:nuget/CommunityToolkit.Aspire.Hosting.MailPit@17.0.0-beta.1075
 - pkg:nuget/CommunityToolkit.Aspire.Hosting.MailPit@17.0.0-beta.1078
 - pkg:nuget/CommunityToolkit.Aspire.Hosting.MailPit@17.0.0-beta.1090
+- pkg:nuget/CommunityToolkit.Aspire.Hosting.MailPit@17.0.1-beta.1093
 - pkg:nuget/CommunityToolkit.Aspire.Hosting.MailPit@9.2.0
 - pkg:nuget/CommunityToolkit.Aspire.Hosting.MailPit@9.2.0-beta.198
 - pkg:nuget/CommunityToolkit.Aspire.Hosting.MailPit@9.2.0-beta.199

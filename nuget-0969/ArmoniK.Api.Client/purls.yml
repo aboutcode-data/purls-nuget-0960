@@ -2594,8 +2594,10 @@
 - pkg:nuget/ArmoniK.Api.Client@3.30.0-wkfeatrusttransportreexports.77.7155d443
 - pkg:nuget/ArmoniK.Api.Client@3.30.0-wkrefactorrustconfigutils.51.94120880
 - pkg:nuget/ArmoniK.Api.Client@3.30.0-wkrefactorrusttransportdropstonic.63.515d0086
+- pkg:nuget/ArmoniK.Api.Client@3.30.1-renovateallminorpatch.1.858670e9
 - pkg:nuget/ArmoniK.Api.Client@3.30.1-renovateangularnpm.1.e5ce897f
 - pkg:nuget/ArmoniK.Api.Client@3.30.1-renovategithubactions.1.57dc2134
+- pkg:nuget/ArmoniK.Api.Client@3.30.1-renovategithubactions.1.65cad9a0
 - pkg:nuget/ArmoniK.Api.Client@3.30.1-renovatejavamaven.1.76946328
 - pkg:nuget/ArmoniK.Api.Client@3.30.1-renovatenpmglobvulnerability.1.c9f88304
 - pkg:nuget/ArmoniK.Api.Client@3.30.1-renovatenpmprotobufjsvulnerability.1.fe249473

@@ -28,3 +28,4 @@
 - pkg:nuget/RailReader.Core@0.88.0
 - pkg:nuget/RailReader.Core@0.89.0
 - pkg:nuget/RailReader.Core@0.9.0
+- pkg:nuget/RailReader.Core@0.96.0

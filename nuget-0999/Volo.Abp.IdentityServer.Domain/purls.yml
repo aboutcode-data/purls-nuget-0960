@@ -32,6 +32,7 @@
 - pkg:nuget/Volo.Abp.IdentityServer.Domain@10.7.0-rc.2
 - pkg:nuget/Volo.Abp.IdentityServer.Domain@10.7.0-rc.3
 - pkg:nuget/Volo.Abp.IdentityServer.Domain@10.7.0-rc.5
+- pkg:nuget/Volo.Abp.IdentityServer.Domain@11.0.1
 - pkg:nuget/Volo.Abp.IdentityServer.Domain@2.0.0
 - pkg:nuget/Volo.Abp.IdentityServer.Domain@2.0.1
 - pkg:nuget/Volo.Abp.IdentityServer.Domain@2.1.0

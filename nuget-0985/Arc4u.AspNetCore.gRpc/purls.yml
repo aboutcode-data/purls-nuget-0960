@@ -1,4 +1,6 @@
+- pkg:nuget/Arc4u.AspNetCore.gRpc@9.0.0
 - pkg:nuget/Arc4u.AspNetCore.gRpc@9.0.0-preview01
 - pkg:nuget/Arc4u.AspNetCore.gRpc@9.0.0-preview02
 - pkg:nuget/Arc4u.AspNetCore.gRpc@9.0.0-preview04
 - pkg:nuget/Arc4u.AspNetCore.gRpc@9.0.0-preview18
+- pkg:nuget/Arc4u.AspNetCore.gRpc@9.0.0-preview40

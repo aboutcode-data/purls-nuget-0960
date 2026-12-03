@@ -1330,6 +1330,8 @@
 - pkg:nuget/Pulumi.Aws@7.54.0-alpha.1793840765
 - pkg:nuget/Pulumi.Aws@7.55.0-alpha.1794464884
 - pkg:nuget/Pulumi.Aws@7.56.0-alpha.1796057430
+- pkg:nuget/Pulumi.Aws@7.56.0-alpha.1796196025
+- pkg:nuget/Pulumi.Aws@7.56.0-alpha.1796263226
 - pkg:nuget/Pulumi.Aws@7.6.0
 - pkg:nuget/Pulumi.Aws@7.6.0-alpha.1755718609
 - pkg:nuget/Pulumi.Aws@7.6.0-alpha.1755821487

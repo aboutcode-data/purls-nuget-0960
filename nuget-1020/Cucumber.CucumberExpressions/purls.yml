@@ -12,3 +12,4 @@
 - pkg:nuget/Cucumber.CucumberExpressions@17.0.2
 - pkg:nuget/Cucumber.CucumberExpressions@17.1.0
 - pkg:nuget/Cucumber.CucumberExpressions@18.0.1
+- pkg:nuget/Cucumber.CucumberExpressions@20.2.0

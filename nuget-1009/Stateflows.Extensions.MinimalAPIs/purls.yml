@@ -12,3 +12,5 @@
 - pkg:nuget/Stateflows.Extensions.MinimalAPIs@0.17.9-alpha
 - pkg:nuget/Stateflows.Extensions.MinimalAPIs@0.19.5-beta
 - pkg:nuget/Stateflows.Extensions.MinimalAPIs@0.20.7-beta
+- pkg:nuget/Stateflows.Extensions.MinimalAPIs@0.21.1-beta
+- pkg:nuget/Stateflows.Extensions.MinimalAPIs@0.23.1-beta

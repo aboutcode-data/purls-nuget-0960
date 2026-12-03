@@ -13,6 +13,10 @@
 - pkg:nuget/Soenneker.GitHub.Artifacts@11.0.1865
 - pkg:nuget/Soenneker.GitHub.Artifacts@11.0.1876
 - pkg:nuget/Soenneker.GitHub.Artifacts@11.0.1886
+- pkg:nuget/Soenneker.GitHub.Artifacts@11.0.1896
+- pkg:nuget/Soenneker.GitHub.Artifacts@11.0.1906
+- pkg:nuget/Soenneker.GitHub.Artifacts@11.0.1908
+- pkg:nuget/Soenneker.GitHub.Artifacts@11.0.1911
 - pkg:nuget/Soenneker.GitHub.Artifacts@3.0.1
 - pkg:nuget/Soenneker.GitHub.Artifacts@3.0.10
 - pkg:nuget/Soenneker.GitHub.Artifacts@3.0.100

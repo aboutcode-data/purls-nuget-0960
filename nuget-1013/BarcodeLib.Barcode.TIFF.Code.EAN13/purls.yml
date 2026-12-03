@@ -27,3 +27,6 @@
 - pkg:nuget/BarcodeLib.Barcode.TIFF.Code.EAN13@8.0.0.22
 - pkg:nuget/BarcodeLib.Barcode.TIFF.Code.EAN13@8.0.0.30
 - pkg:nuget/BarcodeLib.Barcode.TIFF.Code.EAN13@8.0.0.31
+- pkg:nuget/BarcodeLib.Barcode.TIFF.Code.EAN13@8.0.0.41
+- pkg:nuget/BarcodeLib.Barcode.TIFF.Code.EAN13@8.0.0.43
+- pkg:nuget/BarcodeLib.Barcode.TIFF.Code.EAN13@8.0.0.46

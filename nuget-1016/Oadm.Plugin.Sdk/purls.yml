@@ -1,0 +1,5 @@
+- pkg:nuget/Oadm.Plugin.Sdk@3.5.1
+- pkg:nuget/Oadm.Plugin.Sdk@4.0.2
+- pkg:nuget/Oadm.Plugin.Sdk@4.10.1
+- pkg:nuget/Oadm.Plugin.Sdk@4.7.1
+- pkg:nuget/Oadm.Plugin.Sdk@5.2.0

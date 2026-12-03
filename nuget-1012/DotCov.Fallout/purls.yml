@@ -1,0 +1,5 @@
+- pkg:nuget/DotCov.Fallout@1.1.0
+- pkg:nuget/DotCov.Fallout@1.7.0
+- pkg:nuget/DotCov.Fallout@3.0.1
+- pkg:nuget/DotCov.Fallout@4.3.0
+- pkg:nuget/DotCov.Fallout@4.7.1

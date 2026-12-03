@@ -8,6 +8,7 @@
 - pkg:nuget/Volo.CmsKit.Application.Contracts@10.7.0-rc.3
 - pkg:nuget/Volo.CmsKit.Application.Contracts@10.7.0-rc.5
 - pkg:nuget/Volo.CmsKit.Application.Contracts@11.0.0-rc.3
+- pkg:nuget/Volo.CmsKit.Application.Contracts@11.0.1
 - pkg:nuget/Volo.CmsKit.Application.Contracts@4.3.0
 - pkg:nuget/Volo.CmsKit.Application.Contracts@4.3.0-rc.1
 - pkg:nuget/Volo.CmsKit.Application.Contracts@4.3.0-rc.2

@@ -26,3 +26,4 @@
 - pkg:nuget/Monq.Core.HttpClientExtensions@6.0.0
 - pkg:nuget/Monq.Core.HttpClientExtensions@6.0.0-rev-11680749803
 - pkg:nuget/Monq.Core.HttpClientExtensions@6.0.0-rev-11682706722
+- pkg:nuget/Monq.Core.HttpClientExtensions@8.0.0-rev-42361495470

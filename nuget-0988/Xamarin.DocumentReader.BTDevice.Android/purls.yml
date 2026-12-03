@@ -36,6 +36,12 @@
 - pkg:nuget/Xamarin.DocumentReader.BTDevice.Android@9.10.186-nightly
 - pkg:nuget/Xamarin.DocumentReader.BTDevice.Android@9.10.187-rc
 - pkg:nuget/Xamarin.DocumentReader.BTDevice.Android@9.10.192-nightly
+- pkg:nuget/Xamarin.DocumentReader.BTDevice.Android@9.11.195-nightly
+- pkg:nuget/Xamarin.DocumentReader.BTDevice.Android@9.11.196-rc
+- pkg:nuget/Xamarin.DocumentReader.BTDevice.Android@9.11.202-rc
+- pkg:nuget/Xamarin.DocumentReader.BTDevice.Android@9.11.208-rc
+- pkg:nuget/Xamarin.DocumentReader.BTDevice.Android@9.11.215-rc
+- pkg:nuget/Xamarin.DocumentReader.BTDevice.Android@9.11.217-rc
 - pkg:nuget/Xamarin.DocumentReader.BTDevice.Android@9.8.108-rc
 - pkg:nuget/Xamarin.DocumentReader.BTDevice.Android@9.8.49-rc
 - pkg:nuget/Xamarin.DocumentReader.BTDevice.Android@9.8.70-rc

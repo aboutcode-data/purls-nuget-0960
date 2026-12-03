@@ -1,4 +1,7 @@
 - pkg:nuget/MVFC.Aspire.Helpers.Gotenberg@10.1.0
+- pkg:nuget/MVFC.Aspire.Helpers.Gotenberg@11.0.0
+- pkg:nuget/MVFC.Aspire.Helpers.Gotenberg@11.0.1
+- pkg:nuget/MVFC.Aspire.Helpers.Gotenberg@12.2.0
 - pkg:nuget/MVFC.Aspire.Helpers.Gotenberg@6.2.0
 - pkg:nuget/MVFC.Aspire.Helpers.Gotenberg@6.4.0
 - pkg:nuget/MVFC.Aspire.Helpers.Gotenberg@6.4.2

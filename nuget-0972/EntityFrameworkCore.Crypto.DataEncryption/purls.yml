@@ -1,3 +1,7 @@
+- pkg:nuget/EntityFrameworkCore.Crypto.DataEncryption@10.4.0
+- pkg:nuget/EntityFrameworkCore.Crypto.DataEncryption@10.5.0
+- pkg:nuget/EntityFrameworkCore.Crypto.DataEncryption@10.7.0
+- pkg:nuget/EntityFrameworkCore.Crypto.DataEncryption@11.0.0
 - pkg:nuget/EntityFrameworkCore.Crypto.DataEncryption@8.0.0
 - pkg:nuget/EntityFrameworkCore.Crypto.DataEncryption@8.0.1
 - pkg:nuget/EntityFrameworkCore.Crypto.DataEncryption@8.0.2

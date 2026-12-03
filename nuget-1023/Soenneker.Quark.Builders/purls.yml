@@ -3,6 +3,10 @@
 - pkg:nuget/Soenneker.Quark.Builders@11.0.354
 - pkg:nuget/Soenneker.Quark.Builders@11.0.357
 - pkg:nuget/Soenneker.Quark.Builders@11.0.373
+- pkg:nuget/Soenneker.Quark.Builders@11.0.377
+- pkg:nuget/Soenneker.Quark.Builders@11.0.390
+- pkg:nuget/Soenneker.Quark.Builders@11.0.392
+- pkg:nuget/Soenneker.Quark.Builders@11.0.395
 - pkg:nuget/Soenneker.Quark.Builders@4.0.100
 - pkg:nuget/Soenneker.Quark.Builders@4.0.112
 - pkg:nuget/Soenneker.Quark.Builders@4.0.115

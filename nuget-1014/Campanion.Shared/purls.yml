@@ -1,1 +1,4 @@
 - pkg:nuget/Campanion.Shared@1.1.0
+- pkg:nuget/Campanion.Shared@1.1.18
+- pkg:nuget/Campanion.Shared@1.1.19
+- pkg:nuget/Campanion.Shared@1.1.20

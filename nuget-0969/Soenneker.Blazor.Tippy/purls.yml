@@ -22,6 +22,12 @@
 - pkg:nuget/Soenneker.Blazor.Tippy@11.0.1679
 - pkg:nuget/Soenneker.Blazor.Tippy@11.0.1680
 - pkg:nuget/Soenneker.Blazor.Tippy@11.0.1683
+- pkg:nuget/Soenneker.Blazor.Tippy@11.0.1696
+- pkg:nuget/Soenneker.Blazor.Tippy@11.0.1699
+- pkg:nuget/Soenneker.Blazor.Tippy@11.0.1701
+- pkg:nuget/Soenneker.Blazor.Tippy@11.0.1708
+- pkg:nuget/Soenneker.Blazor.Tippy@11.0.1713
+- pkg:nuget/Soenneker.Blazor.Tippy@11.0.1716
 - pkg:nuget/Soenneker.Blazor.Tippy@2.1.1
 - pkg:nuget/Soenneker.Blazor.Tippy@2.1.10
 - pkg:nuget/Soenneker.Blazor.Tippy@2.1.100

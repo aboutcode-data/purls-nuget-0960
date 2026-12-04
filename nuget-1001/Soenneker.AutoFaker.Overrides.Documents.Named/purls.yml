@@ -5,6 +5,7 @@
 - pkg:nuget/Soenneker.AutoFaker.Overrides.Documents.Named@11.0.492
 - pkg:nuget/Soenneker.AutoFaker.Overrides.Documents.Named@11.0.498
 - pkg:nuget/Soenneker.AutoFaker.Overrides.Documents.Named@11.0.504
+- pkg:nuget/Soenneker.AutoFaker.Overrides.Documents.Named@11.0.509
 - pkg:nuget/Soenneker.AutoFaker.Overrides.Documents.Named@3.0.1
 - pkg:nuget/Soenneker.AutoFaker.Overrides.Documents.Named@3.0.10
 - pkg:nuget/Soenneker.AutoFaker.Overrides.Documents.Named@3.0.100

@@ -18,3 +18,5 @@
 - pkg:nuget/KellerAg.Shared.Entities@3.26.29
 - pkg:nuget/KellerAg.Shared.Entities@3.26.45
 - pkg:nuget/KellerAg.Shared.Entities@3.26.51
+- pkg:nuget/KellerAg.Shared.Entities@3.26.57
+- pkg:nuget/KellerAg.Shared.Entities@3.26.58

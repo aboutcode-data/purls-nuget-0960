@@ -1,0 +1,4 @@
+- pkg:nuget/LiteSpec.Cli.win-arm64@5.2.0
+- pkg:nuget/LiteSpec.Cli.win-arm64@7.0.0-rc.16
+- pkg:nuget/LiteSpec.Cli.win-arm64@7.0.0-rc.23
+- pkg:nuget/LiteSpec.Cli.win-arm64@7.0.0-rc.4

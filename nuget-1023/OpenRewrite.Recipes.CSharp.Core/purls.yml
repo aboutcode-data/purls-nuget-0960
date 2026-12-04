@@ -12,6 +12,8 @@
 - pkg:nuget/OpenRewrite.Recipes.CSharp.Core@0.3.0-snapshot.20260629175630
 - pkg:nuget/OpenRewrite.Recipes.CSharp.Core@0.35.0
 - pkg:nuget/OpenRewrite.Recipes.CSharp.Core@0.36.0
+- pkg:nuget/OpenRewrite.Recipes.CSharp.Core@0.40.0
+- pkg:nuget/OpenRewrite.Recipes.CSharp.Core@0.41.0
 - pkg:nuget/OpenRewrite.Recipes.CSharp.Core@0.5.0-snapshot.20260806225022
 - pkg:nuget/OpenRewrite.Recipes.CSharp.Core@0.5.0-snapshot.20260811172550
 - pkg:nuget/OpenRewrite.Recipes.CSharp.Core@0.6.0-snapshot.20260820171651

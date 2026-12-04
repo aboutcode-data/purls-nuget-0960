@@ -8,3 +8,4 @@
 - pkg:nuget/SharpExifTool@12.86.0.2
 - pkg:nuget/SharpExifTool@12.87.0.1
 - pkg:nuget/SharpExifTool@13.32.0.1
+- pkg:nuget/SharpExifTool@13.64.0.1

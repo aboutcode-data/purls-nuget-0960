@@ -1,3 +1,10 @@
+- pkg:nuget/BarcodeLib.Ocr.Urdu@8.0.0.15
+- pkg:nuget/BarcodeLib.Ocr.Urdu@8.0.0.20
+- pkg:nuget/BarcodeLib.Ocr.Urdu@8.0.0.23
+- pkg:nuget/BarcodeLib.Ocr.Urdu@8.0.0.28
+- pkg:nuget/BarcodeLib.Ocr.Urdu@8.0.0.35
+- pkg:nuget/BarcodeLib.Ocr.Urdu@8.0.0.36
+- pkg:nuget/BarcodeLib.Ocr.Urdu@8.0.0.37
 - pkg:nuget/BarcodeLib.Ocr.Urdu@8.0.0.5
 - pkg:nuget/BarcodeLib.Ocr.Urdu@8.0.0.7
 - pkg:nuget/BarcodeLib.Ocr.Urdu@8.0.0.9

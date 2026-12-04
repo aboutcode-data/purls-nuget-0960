@@ -1,2 +1,7 @@
+- pkg:nuget/BarcodeLib.RDLC.Format.Code93@7.4.0.15
+- pkg:nuget/BarcodeLib.RDLC.Format.Code93@7.4.0.23
+- pkg:nuget/BarcodeLib.RDLC.Format.Code93@7.4.0.28
+- pkg:nuget/BarcodeLib.RDLC.Format.Code93@7.4.0.36
+- pkg:nuget/BarcodeLib.RDLC.Format.Code93@7.4.0.37
 - pkg:nuget/BarcodeLib.RDLC.Format.Code93@7.4.0.5
 - pkg:nuget/BarcodeLib.RDLC.Format.Code93@7.4.0.9

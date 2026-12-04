@@ -44,3 +44,7 @@
 - pkg:nuget/Benevia.Core.Automation@0.10.5-ci.801
 - pkg:nuget/Benevia.Core.Automation@0.10.5-ci.802
 - pkg:nuget/Benevia.Core.Automation@0.10.5-ci.808
+- pkg:nuget/Benevia.Core.Automation@0.10.5-ci.812
+- pkg:nuget/Benevia.Core.Automation@0.10.5-ci.814
+- pkg:nuget/Benevia.Core.Automation@0.10.5-ci.815
+- pkg:nuget/Benevia.Core.Automation@0.10.5-ci.816

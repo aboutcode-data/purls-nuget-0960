@@ -1,3 +1,15 @@
+- pkg:nuget/Soenneker.Bandwidth.HttpClients@11.0.168
+- pkg:nuget/Soenneker.Bandwidth.HttpClients@11.0.170
+- pkg:nuget/Soenneker.Bandwidth.HttpClients@11.0.173
+- pkg:nuget/Soenneker.Bandwidth.HttpClients@11.0.174
+- pkg:nuget/Soenneker.Bandwidth.HttpClients@11.0.181
+- pkg:nuget/Soenneker.Bandwidth.HttpClients@11.0.185
+- pkg:nuget/Soenneker.Bandwidth.HttpClients@11.0.191
+- pkg:nuget/Soenneker.Bandwidth.HttpClients@11.0.193
+- pkg:nuget/Soenneker.Bandwidth.HttpClients@11.0.197
+- pkg:nuget/Soenneker.Bandwidth.HttpClients@11.0.202
+- pkg:nuget/Soenneker.Bandwidth.HttpClients@11.0.206
+- pkg:nuget/Soenneker.Bandwidth.HttpClients@11.0.207
 - pkg:nuget/Soenneker.Bandwidth.HttpClients@4.0.10
 - pkg:nuget/Soenneker.Bandwidth.HttpClients@4.0.106
 - pkg:nuget/Soenneker.Bandwidth.HttpClients@4.0.114

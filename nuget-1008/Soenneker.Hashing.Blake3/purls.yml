@@ -5,6 +5,11 @@
 - pkg:nuget/Soenneker.Hashing.Blake3@11.0.207
 - pkg:nuget/Soenneker.Hashing.Blake3@11.0.215
 - pkg:nuget/Soenneker.Hashing.Blake3@11.0.216
+- pkg:nuget/Soenneker.Hashing.Blake3@11.0.222
+- pkg:nuget/Soenneker.Hashing.Blake3@11.0.228
+- pkg:nuget/Soenneker.Hashing.Blake3@11.0.230
+- pkg:nuget/Soenneker.Hashing.Blake3@11.0.234
+- pkg:nuget/Soenneker.Hashing.Blake3@11.0.236
 - pkg:nuget/Soenneker.Hashing.Blake3@4.0.117
 - pkg:nuget/Soenneker.Hashing.Blake3@4.0.119
 - pkg:nuget/Soenneker.Hashing.Blake3@4.0.131

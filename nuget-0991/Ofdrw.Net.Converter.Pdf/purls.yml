@@ -1,1 +1,5 @@
 - pkg:nuget/Ofdrw.Net.Converter.Pdf@0.1.0-preview.5
+- pkg:nuget/Ofdrw.Net.Converter.Pdf@0.1.0-preview.7
+- pkg:nuget/Ofdrw.Net.Converter.Pdf@0.1.0-preview.8
+- pkg:nuget/Ofdrw.Net.Converter.Pdf@0.2.0
+- pkg:nuget/Ofdrw.Net.Converter.Pdf@0.5.1

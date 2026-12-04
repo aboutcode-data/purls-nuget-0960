@@ -1,5 +1,6 @@
 - pkg:nuget/ZhileTime.Hope.UserPoints.EntityFrameworkCore@11.0.0
 - pkg:nuget/ZhileTime.Hope.UserPoints.EntityFrameworkCore@12.1.0
+- pkg:nuget/ZhileTime.Hope.UserPoints.EntityFrameworkCore@13.1.0
 - pkg:nuget/ZhileTime.Hope.UserPoints.EntityFrameworkCore@2.7.0
 - pkg:nuget/ZhileTime.Hope.UserPoints.EntityFrameworkCore@2.7.2
 - pkg:nuget/ZhileTime.Hope.UserPoints.EntityFrameworkCore@3.0.0

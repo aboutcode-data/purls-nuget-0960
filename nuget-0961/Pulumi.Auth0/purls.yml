@@ -516,6 +516,7 @@
 - pkg:nuget/Pulumi.Auth0@3.55.1
 - pkg:nuget/Pulumi.Auth0@3.56.0-alpha.1793683678
 - pkg:nuget/Pulumi.Auth0@3.57.0-alpha.1794374359
+- pkg:nuget/Pulumi.Auth0@3.59.0
 - pkg:nuget/Pulumi.Auth0@3.6.0
 - pkg:nuget/Pulumi.Auth0@3.6.0-alpha.1721711531
 - pkg:nuget/Pulumi.Auth0@3.6.0-alpha.1721884306

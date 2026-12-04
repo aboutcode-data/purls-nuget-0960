@@ -5,6 +5,7 @@
 - pkg:nuget/rna.Core.Base.Infrastructure@0.1.16
 - pkg:nuget/rna.Core.Base.Infrastructure@0.1.17
 - pkg:nuget/rna.Core.Base.Infrastructure@0.1.2
+- pkg:nuget/rna.Core.Base.Infrastructure@0.10.11
 - pkg:nuget/rna.Core.Base.Infrastructure@0.2.0
 - pkg:nuget/rna.Core.Base.Infrastructure@0.2.10
 - pkg:nuget/rna.Core.Base.Infrastructure@0.2.11

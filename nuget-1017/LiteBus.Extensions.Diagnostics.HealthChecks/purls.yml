@@ -1,0 +1,4 @@
+- pkg:nuget/LiteBus.Extensions.Diagnostics.HealthChecks@7.0.0-preview.3
+- pkg:nuget/LiteBus.Extensions.Diagnostics.HealthChecks@8.0.0-preview.2
+- pkg:nuget/LiteBus.Extensions.Diagnostics.HealthChecks@8.0.0-preview.3
+- pkg:nuget/LiteBus.Extensions.Diagnostics.HealthChecks@8.0.0-preview.8

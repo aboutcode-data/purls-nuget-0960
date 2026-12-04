@@ -1,0 +1,3 @@
+- pkg:nuget/LiteBus.Auditing.Storage.Marten@8.0.0-preview.12
+- pkg:nuget/LiteBus.Auditing.Storage.Marten@8.0.0-preview.3
+- pkg:nuget/LiteBus.Auditing.Storage.Marten@8.0.0-preview.8

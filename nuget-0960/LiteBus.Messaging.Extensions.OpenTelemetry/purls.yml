@@ -1,0 +1,5 @@
+- pkg:nuget/LiteBus.Messaging.Extensions.OpenTelemetry@7.0.0-preview.3
+- pkg:nuget/LiteBus.Messaging.Extensions.OpenTelemetry@8.0.0-preview.12
+- pkg:nuget/LiteBus.Messaging.Extensions.OpenTelemetry@8.0.0-preview.2
+- pkg:nuget/LiteBus.Messaging.Extensions.OpenTelemetry@8.0.0-preview.3
+- pkg:nuget/LiteBus.Messaging.Extensions.OpenTelemetry@8.0.0-preview.8

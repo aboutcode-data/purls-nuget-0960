@@ -5,4 +5,5 @@
 - pkg:nuget/Lexicom.Testing.DependencyInjection.EntityFramework@10.0.41
 - pkg:nuget/Lexicom.Testing.DependencyInjection.EntityFramework@10.0.53
 - pkg:nuget/Lexicom.Testing.DependencyInjection.EntityFramework@10.0.54
+- pkg:nuget/Lexicom.Testing.DependencyInjection.EntityFramework@11.0.4
 - pkg:nuget/Lexicom.Testing.DependencyInjection.EntityFramework@9.0.17

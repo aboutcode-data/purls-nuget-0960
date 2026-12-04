@@ -1,3 +1,8 @@
 - pkg:nuget/Aneiang.Yarp.Dashboard@2.0.0
 - pkg:nuget/Aneiang.Yarp.Dashboard@2.0.1-beta
 - pkg:nuget/Aneiang.Yarp.Dashboard@2.3.0
+- pkg:nuget/Aneiang.Yarp.Dashboard@2.3.0.10
+- pkg:nuget/Aneiang.Yarp.Dashboard@2.3.0.21
+- pkg:nuget/Aneiang.Yarp.Dashboard@2.3.0.22
+- pkg:nuget/Aneiang.Yarp.Dashboard@2.3.0.30-preview.1
+- pkg:nuget/Aneiang.Yarp.Dashboard@2.3.0.41

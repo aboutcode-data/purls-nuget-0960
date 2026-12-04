@@ -57,6 +57,7 @@
 - pkg:nuget/VirtoCommerce.Platform.Data.MySql@3.1100.0-alpha.13467-vcst-6639-mcp-client-self-registration
 - pkg:nuget/VirtoCommerce.Platform.Data.MySql@3.1100.0-alpha.13475-vcst-6639-mcp-client-self-registration
 - pkg:nuget/VirtoCommerce.Platform.Data.MySql@3.1107.0
+- pkg:nuget/VirtoCommerce.Platform.Data.MySql@3.1109.0
 - pkg:nuget/VirtoCommerce.Platform.Data.MySql@3.264.0
 - pkg:nuget/VirtoCommerce.Platform.Data.MySql@3.264.0-alpha.12523
 - pkg:nuget/VirtoCommerce.Platform.Data.MySql@3.264.1

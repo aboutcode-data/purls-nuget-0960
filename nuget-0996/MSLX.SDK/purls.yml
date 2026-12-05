@@ -70,3 +70,6 @@
 - pkg:nuget/MSLX.SDK@1.7.8-dev-202611191656
 - pkg:nuget/MSLX.SDK@1.7.9.1-dev-202611231446
 - pkg:nuget/MSLX.SDK@1.8.0.1-dev-202611242006
+- pkg:nuget/MSLX.SDK@1.8.1
+- pkg:nuget/MSLX.SDK@1.8.1.1-dev-202612041630
+- pkg:nuget/MSLX.SDK@1.8.1.1-dev-202612041632

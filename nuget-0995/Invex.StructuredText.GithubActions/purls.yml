@@ -13,3 +13,4 @@
 - pkg:nuget/Invex.StructuredText.GithubActions@3.4.0
 - pkg:nuget/Invex.StructuredText.GithubActions@3.4.0-beta.feature-cld-net11-target.4
 - pkg:nuget/Invex.StructuredText.GithubActions@3.4.0-rc.5
+- pkg:nuget/Invex.StructuredText.GithubActions@3.5.0-rc.8

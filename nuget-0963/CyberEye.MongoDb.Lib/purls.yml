@@ -68,3 +68,4 @@
 - pkg:nuget/CyberEye.MongoDb.Lib@3.0.17
 - pkg:nuget/CyberEye.MongoDb.Lib@3.0.3
 - pkg:nuget/CyberEye.MongoDb.Lib@3.0.37
+- pkg:nuget/CyberEye.MongoDb.Lib@3.0.39

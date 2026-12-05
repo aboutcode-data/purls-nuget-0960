@@ -89,4 +89,5 @@
 - pkg:nuget/Microsoft.SemanticKernel.Plugins.Grpc@1.7.1-alpha
 - pkg:nuget/Microsoft.SemanticKernel.Plugins.Grpc@1.79.0-alpha
 - pkg:nuget/Microsoft.SemanticKernel.Plugins.Grpc@1.8.0-alpha
+- pkg:nuget/Microsoft.SemanticKernel.Plugins.Grpc@1.83.0-alpha
 - pkg:nuget/Microsoft.SemanticKernel.Plugins.Grpc@1.9.0-alpha

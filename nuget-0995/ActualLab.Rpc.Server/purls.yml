@@ -116,6 +116,7 @@
 - pkg:nuget/ActualLab.Rpc.Server@16.1.1
 - pkg:nuget/ActualLab.Rpc.Server@16.1.30
 - pkg:nuget/ActualLab.Rpc.Server@16.1.8
+- pkg:nuget/ActualLab.Rpc.Server@16.2.11
 - pkg:nuget/ActualLab.Rpc.Server@7.0.10
 - pkg:nuget/ActualLab.Rpc.Server@7.0.12
 - pkg:nuget/ActualLab.Rpc.Server@7.0.13

@@ -3,6 +3,9 @@
 - pkg:nuget/OBotGovernance@26.10.25
 - pkg:nuget/OBotGovernance@26.10.31
 - pkg:nuget/OBotGovernance@26.10.35
+- pkg:nuget/OBotGovernance@26.11.16
+- pkg:nuget/OBotGovernance@26.11.30
+- pkg:nuget/OBotGovernance@26.12.1
 - pkg:nuget/OBotGovernance@26.8.17
 - pkg:nuget/OBotGovernance@26.8.27
 - pkg:nuget/OBotGovernance@26.8.28

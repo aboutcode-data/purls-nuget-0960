@@ -37,3 +37,4 @@
 - pkg:nuget/Leistd.EventBus.Core@2.0.0-beta.522
 - pkg:nuget/Leistd.EventBus.Core@2.0.0-beta.524
 - pkg:nuget/Leistd.EventBus.Core@2.0.0-beta.582
+- pkg:nuget/Leistd.EventBus.Core@2.1.0-beta.22

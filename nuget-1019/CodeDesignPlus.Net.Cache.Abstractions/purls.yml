@@ -155,3 +155,5 @@
 - pkg:nuget/CodeDesignPlus.Net.Cache.Abstractions@1.0.0-beta.14025
 - pkg:nuget/CodeDesignPlus.Net.Cache.Abstractions@1.0.0-beta.14114
 - pkg:nuget/CodeDesignPlus.Net.Cache.Abstractions@1.0.0-rc.7140
+- pkg:nuget/CodeDesignPlus.Net.Cache.Abstractions@10.0.0-beta.128
+- pkg:nuget/CodeDesignPlus.Net.Cache.Abstractions@10.0.0-beta.86

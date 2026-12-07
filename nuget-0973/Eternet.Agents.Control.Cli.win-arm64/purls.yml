@@ -17,3 +17,6 @@
 - pkg:nuget/Eternet.Agents.Control.Cli.win-arm64@5.2.6
 - pkg:nuget/Eternet.Agents.Control.Cli.win-arm64@5.2.61
 - pkg:nuget/Eternet.Agents.Control.Cli.win-arm64@5.2.67
+- pkg:nuget/Eternet.Agents.Control.Cli.win-arm64@5.2.73
+- pkg:nuget/Eternet.Agents.Control.Cli.win-arm64@5.2.80
+- pkg:nuget/Eternet.Agents.Control.Cli.win-arm64@5.2.81

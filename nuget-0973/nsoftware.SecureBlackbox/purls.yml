@@ -44,3 +44,4 @@
 - pkg:nuget/nsoftware.SecureBlackbox@24.0.9250
 - pkg:nuget/nsoftware.SecureBlackbox@24.0.9315
 - pkg:nuget/nsoftware.SecureBlackbox@24.0.9375
+- pkg:nuget/nsoftware.SecureBlackbox@26.0.9835

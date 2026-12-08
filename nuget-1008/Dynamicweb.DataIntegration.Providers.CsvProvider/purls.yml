@@ -85,6 +85,7 @@
 - pkg:nuget/Dynamicweb.DataIntegration.Providers.CsvProvider@10.28.10
 - pkg:nuget/Dynamicweb.DataIntegration.Providers.CsvProvider@10.28.16
 - pkg:nuget/Dynamicweb.DataIntegration.Providers.CsvProvider@10.28.8
+- pkg:nuget/Dynamicweb.DataIntegration.Providers.CsvProvider@10.29.16
 - pkg:nuget/Dynamicweb.DataIntegration.Providers.CsvProvider@10.29.3-PreRelease
 - pkg:nuget/Dynamicweb.DataIntegration.Providers.CsvProvider@10.29.8
 - pkg:nuget/Dynamicweb.DataIntegration.Providers.CsvProvider@10.30.4

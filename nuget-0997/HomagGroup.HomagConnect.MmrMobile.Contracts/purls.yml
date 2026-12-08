@@ -349,6 +349,7 @@
 - pkg:nuget/HomagGroup.HomagConnect.MmrMobile.Contracts@2.2.4-preview.90
 - pkg:nuget/HomagGroup.HomagConnect.MmrMobile.Contracts@2.2.5-preview.100
 - pkg:nuget/HomagGroup.HomagConnect.MmrMobile.Contracts@2.2.5-preview.102
+- pkg:nuget/HomagGroup.HomagConnect.MmrMobile.Contracts@2.2.5-preview.105
 - pkg:nuget/HomagGroup.HomagConnect.MmrMobile.Contracts@2.2.5-preview.11
 - pkg:nuget/HomagGroup.HomagConnect.MmrMobile.Contracts@2.2.5-preview.16
 - pkg:nuget/HomagGroup.HomagConnect.MmrMobile.Contracts@2.2.5-preview.29

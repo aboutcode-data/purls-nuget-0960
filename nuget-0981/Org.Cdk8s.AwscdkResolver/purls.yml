@@ -393,6 +393,7 @@
 - pkg:nuget/Org.Cdk8s.AwscdkResolver@0.0.755
 - pkg:nuget/Org.Cdk8s.AwscdkResolver@0.0.757
 - pkg:nuget/Org.Cdk8s.AwscdkResolver@0.0.76
+- pkg:nuget/Org.Cdk8s.AwscdkResolver@0.0.760
 - pkg:nuget/Org.Cdk8s.AwscdkResolver@0.0.77
 - pkg:nuget/Org.Cdk8s.AwscdkResolver@0.0.78
 - pkg:nuget/Org.Cdk8s.AwscdkResolver@0.0.79

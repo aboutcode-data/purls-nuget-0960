@@ -1289,3 +1289,4 @@
 - pkg:nuget/AWSSDK.SecurityToken@4.0.6.6
 - pkg:nuget/AWSSDK.SecurityToken@4.0.7.3
 - pkg:nuget/AWSSDK.SecurityToken@4.1.0
+- pkg:nuget/AWSSDK.SecurityToken@4.1.3

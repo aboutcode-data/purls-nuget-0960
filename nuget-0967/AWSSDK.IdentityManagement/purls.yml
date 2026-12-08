@@ -1297,3 +1297,4 @@
 - pkg:nuget/AWSSDK.IdentityManagement@4.0.9.16
 - pkg:nuget/AWSSDK.IdentityManagement@4.0.9.3
 - pkg:nuget/AWSSDK.IdentityManagement@4.1.0
+- pkg:nuget/AWSSDK.IdentityManagement@4.1.5

@@ -54,3 +54,4 @@
 - pkg:nuget/YoyoBoot.Core@10.5.9
 - pkg:nuget/YoyoBoot.Core@10.6.3
 - pkg:nuget/YoyoBoot.Core@10.6.5
+- pkg:nuget/YoyoBoot.Core@10.6.6

@@ -1,3 +1,4 @@
+- pkg:nuget/BootstrapBlazor.AzureOpenAI@11.0.4
 - pkg:nuget/BootstrapBlazor.AzureOpenAI@7.0.0
 - pkg:nuget/BootstrapBlazor.AzureOpenAI@7.0.0-beta01
 - pkg:nuget/BootstrapBlazor.AzureOpenAI@8.0.0

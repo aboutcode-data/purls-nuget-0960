@@ -13,6 +13,7 @@
 - pkg:nuget/VirtoCommerce.NotificationsModule.Twilio@3.1021.0
 - pkg:nuget/VirtoCommerce.NotificationsModule.Twilio@3.1022.0
 - pkg:nuget/VirtoCommerce.NotificationsModule.Twilio@3.1025.0
+- pkg:nuget/VirtoCommerce.NotificationsModule.Twilio@3.1026.0
 - pkg:nuget/VirtoCommerce.NotificationsModule.Twilio@3.11.0
 - pkg:nuget/VirtoCommerce.NotificationsModule.Twilio@3.11.0-alpha.150
 - pkg:nuget/VirtoCommerce.NotificationsModule.Twilio@3.11.0-alpha.151

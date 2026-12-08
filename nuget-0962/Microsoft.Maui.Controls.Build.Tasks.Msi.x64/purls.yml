@@ -13,6 +13,7 @@
 - pkg:nuget/Microsoft.Maui.Controls.Build.Tasks.Msi.x64@10.0.71
 - pkg:nuget/Microsoft.Maui.Controls.Build.Tasks.Msi.x64@11.0.0-preview.5.26304.4
 - pkg:nuget/Microsoft.Maui.Controls.Build.Tasks.Msi.x64@11.0.10
+- pkg:nuget/Microsoft.Maui.Controls.Build.Tasks.Msi.x64@11.0.20
 - pkg:nuget/Microsoft.Maui.Controls.Build.Tasks.Msi.x64@6.0.101-preview.10.2068
 - pkg:nuget/Microsoft.Maui.Controls.Build.Tasks.Msi.x64@6.0.101-preview.11.2349
 - pkg:nuget/Microsoft.Maui.Controls.Build.Tasks.Msi.x64@6.0.101-preview.9.1843

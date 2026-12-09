@@ -3,3 +3,5 @@
 - pkg:nuget/JorgeCostaMacia.DDD.Exception@11.2.0
 - pkg:nuget/JorgeCostaMacia.DDD.Exception@12.0.1-dev.18
 - pkg:nuget/JorgeCostaMacia.DDD.Exception@13.0.0
+- pkg:nuget/JorgeCostaMacia.DDD.Exception@13.0.1
+- pkg:nuget/JorgeCostaMacia.DDD.Exception@13.0.1-dev.21

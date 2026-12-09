@@ -8,3 +8,4 @@
 - pkg:nuget/WoW2.Sdk.Beta.Be.Data.Migrations.Cli@10.0.88-beta
 - pkg:nuget/WoW2.Sdk.Beta.Be.Data.Migrations.Cli@10.0.90-beta
 - pkg:nuget/WoW2.Sdk.Beta.Be.Data.Migrations.Cli@10.0.95-beta
+- pkg:nuget/WoW2.Sdk.Beta.Be.Data.Migrations.Cli@11.0.8-beta

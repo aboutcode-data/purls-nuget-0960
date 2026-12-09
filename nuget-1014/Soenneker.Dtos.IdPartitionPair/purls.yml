@@ -65,6 +65,7 @@
 - pkg:nuget/Soenneker.Dtos.IdPartitionPair@11.0.756
 - pkg:nuget/Soenneker.Dtos.IdPartitionPair@11.0.758
 - pkg:nuget/Soenneker.Dtos.IdPartitionPair@11.0.761
+- pkg:nuget/Soenneker.Dtos.IdPartitionPair@11.0.763
 - pkg:nuget/Soenneker.Dtos.IdPartitionPair@2.0.1
 - pkg:nuget/Soenneker.Dtos.IdPartitionPair@2.0.2
 - pkg:nuget/Soenneker.Dtos.IdPartitionPair@2.0.64

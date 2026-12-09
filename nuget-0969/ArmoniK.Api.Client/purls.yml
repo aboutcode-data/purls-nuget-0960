@@ -2594,6 +2594,7 @@
 - pkg:nuget/ArmoniK.Api.Client@3.30.0-wkfeatrusttransportreexports.77.7155d443
 - pkg:nuget/ArmoniK.Api.Client@3.30.0-wkrefactorrustconfigutils.51.94120880
 - pkg:nuget/ArmoniK.Api.Client@3.30.0-wkrefactorrusttransportdropstonic.63.515d0086
+- pkg:nuget/ArmoniK.Api.Client@3.30.1-cilintprpullrequest.10.3f24d2dd
 - pkg:nuget/ArmoniK.Api.Client@3.30.1-jfcppworkergracefulshutdown.2.e8a0bc91
 - pkg:nuget/ArmoniK.Api.Client@3.30.1-renovateallminorpatch.1.858670e9
 - pkg:nuget/ArmoniK.Api.Client@3.30.1-renovateangularnpm.1.e5ce897f
@@ -2610,6 +2611,7 @@
 - pkg:nuget/ArmoniK.Api.Client@3.30.1-renovatepypi.1.56e3d0dc
 - pkg:nuget/ArmoniK.Api.Client@3.30.1-renovatepypi.1.860ea312
 - pkg:nuget/ArmoniK.Api.Client@3.30.1-renovatepypi.1.f15790e1
+- pkg:nuget/ArmoniK.Api.Client@3.30.1-renovatepypi.10.9d37b096
 - pkg:nuget/ArmoniK.Api.Client@3.4.0
 - pkg:nuget/ArmoniK.Api.Client@3.4.0-33036g7280e8c.36.7280e8c
 - pkg:nuget/ArmoniK.Api.Client@3.4.0-33037g7c81492.37.7c81492

@@ -14,4 +14,5 @@
 - pkg:nuget/mloop@0.46.0
 - pkg:nuget/mloop@0.47.0
 - pkg:nuget/mloop@0.51.0
+- pkg:nuget/mloop@0.55.2
 - pkg:nuget/mloop@1.0.0

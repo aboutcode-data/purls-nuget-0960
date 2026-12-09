@@ -5,6 +5,7 @@
 - pkg:nuget/Soenneker.Azure.Utils.ArmClientUtil@11.0.461
 - pkg:nuget/Soenneker.Azure.Utils.ArmClientUtil@11.0.462
 - pkg:nuget/Soenneker.Azure.Utils.ArmClientUtil@11.0.467
+- pkg:nuget/Soenneker.Azure.Utils.ArmClientUtil@11.0.471
 - pkg:nuget/Soenneker.Azure.Utils.ArmClientUtil@3.0.1
 - pkg:nuget/Soenneker.Azure.Utils.ArmClientUtil@3.0.10
 - pkg:nuget/Soenneker.Azure.Utils.ArmClientUtil@3.0.100

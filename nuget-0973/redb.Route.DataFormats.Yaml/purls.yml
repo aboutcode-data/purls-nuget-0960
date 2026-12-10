@@ -1,3 +1,4 @@
 - pkg:nuget/redb.Route.DataFormats.Yaml@4.5.1
 - pkg:nuget/redb.Route.DataFormats.Yaml@4.7.1
 - pkg:nuget/redb.Route.DataFormats.Yaml@4.7.8
+- pkg:nuget/redb.Route.DataFormats.Yaml@4.7.9

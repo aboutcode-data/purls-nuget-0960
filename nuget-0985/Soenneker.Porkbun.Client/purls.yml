@@ -14,6 +14,8 @@
 - pkg:nuget/Soenneker.Porkbun.Client@11.0.545
 - pkg:nuget/Soenneker.Porkbun.Client@11.0.547
 - pkg:nuget/Soenneker.Porkbun.Client@11.0.549
+- pkg:nuget/Soenneker.Porkbun.Client@11.0.553
+- pkg:nuget/Soenneker.Porkbun.Client@11.0.558
 - pkg:nuget/Soenneker.Porkbun.Client@3.0.1
 - pkg:nuget/Soenneker.Porkbun.Client@3.0.10
 - pkg:nuget/Soenneker.Porkbun.Client@3.0.100

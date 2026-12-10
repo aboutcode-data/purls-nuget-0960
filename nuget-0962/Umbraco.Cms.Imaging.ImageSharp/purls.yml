@@ -165,5 +165,6 @@
 - pkg:nuget/Umbraco.Cms.Imaging.ImageSharp@18.3.0
 - pkg:nuget/Umbraco.Cms.Imaging.ImageSharp@18.3.3
 - pkg:nuget/Umbraco.Cms.Imaging.ImageSharp@18.4.0-rc2
+- pkg:nuget/Umbraco.Cms.Imaging.ImageSharp@19.0.0
 - pkg:nuget/Umbraco.Cms.Imaging.ImageSharp@19.0.0-beta1
 - pkg:nuget/Umbraco.Cms.Imaging.ImageSharp@19.0.0-rc4

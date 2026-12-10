@@ -4,3 +4,4 @@
 - pkg:nuget/redb.Route.IbmMq@4.5.1
 - pkg:nuget/redb.Route.IbmMq@4.7.1
 - pkg:nuget/redb.Route.IbmMq@4.7.8
+- pkg:nuget/redb.Route.IbmMq@4.7.9

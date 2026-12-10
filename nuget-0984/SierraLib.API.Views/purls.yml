@@ -18,6 +18,8 @@
 - pkg:nuget/SierraLib.API.Views@1.0.213
 - pkg:nuget/SierraLib.API.Views@1.0.217
 - pkg:nuget/SierraLib.API.Views@1.0.219
+- pkg:nuget/SierraLib.API.Views@1.0.221
+- pkg:nuget/SierraLib.API.Views@1.0.222
 - pkg:nuget/SierraLib.API.Views@1.0.3
 - pkg:nuget/SierraLib.API.Views@1.0.3-alpha.0.1
 - pkg:nuget/SierraLib.API.Views@1.0.3-alpha.0.2

@@ -14,5 +14,6 @@
 - pkg:nuget/Moonwell@0.29.0
 - pkg:nuget/Moonwell@0.3.0-preview.1
 - pkg:nuget/Moonwell@0.3.2
+- pkg:nuget/Moonwell@0.31.0
 - pkg:nuget/Moonwell@0.4.1
 - pkg:nuget/Moonwell@0.6.0

@@ -6,3 +6,4 @@
 - pkg:nuget/Our.Umbraco.PostgreSql.Umbraco.License@17.8.0-rc
 - pkg:nuget/Our.Umbraco.PostgreSql.Umbraco.License@18.1.0
 - pkg:nuget/Our.Umbraco.PostgreSql.Umbraco.License@18.3.0-rc
+- pkg:nuget/Our.Umbraco.PostgreSql.Umbraco.License@19.0.0

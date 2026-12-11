@@ -38,6 +38,10 @@
 - pkg:nuget/Soenneker.Librarian.AzureBlob@11.0.330
 - pkg:nuget/Soenneker.Librarian.AzureBlob@11.0.331
 - pkg:nuget/Soenneker.Librarian.AzureBlob@11.0.335
+- pkg:nuget/Soenneker.Librarian.AzureBlob@11.0.336
+- pkg:nuget/Soenneker.Librarian.AzureBlob@11.0.340
+- pkg:nuget/Soenneker.Librarian.AzureBlob@11.0.345
+- pkg:nuget/Soenneker.Librarian.AzureBlob@11.0.347
 - pkg:nuget/Soenneker.Librarian.AzureBlob@4.0.100
 - pkg:nuget/Soenneker.Librarian.AzureBlob@4.0.108
 - pkg:nuget/Soenneker.Librarian.AzureBlob@4.0.81

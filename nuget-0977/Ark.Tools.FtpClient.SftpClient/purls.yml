@@ -187,3 +187,4 @@
 - pkg:nuget/Ark.Tools.FtpClient.SftpClient@6.0.6
 - pkg:nuget/Ark.Tools.FtpClient.SftpClient@6.1.1
 - pkg:nuget/Ark.Tools.FtpClient.SftpClient@7.0.0-beta06
+- pkg:nuget/Ark.Tools.FtpClient.SftpClient@7.2.0

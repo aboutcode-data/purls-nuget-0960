@@ -51,6 +51,7 @@
 - pkg:nuget/CK.DB.Actor@27.1.1
 - pkg:nuget/CK.DB.Actor@28.0.0
 - pkg:nuget/CK.DB.Actor@28.1.1
+- pkg:nuget/CK.DB.Actor@30.0.0
 - pkg:nuget/CK.DB.Actor@5.1.0
 - pkg:nuget/CK.DB.Actor@5.2.0
 - pkg:nuget/CK.DB.Actor@6.0.0

@@ -81,6 +81,7 @@
 - pkg:nuget/Huddly.Device.Discovery.Usb.LibUsb@2.30.6
 - pkg:nuget/Huddly.Device.Discovery.Usb.LibUsb@2.31.2
 - pkg:nuget/Huddly.Device.Discovery.Usb.LibUsb@2.34.0
+- pkg:nuget/Huddly.Device.Discovery.Usb.LibUsb@2.39.1
 - pkg:nuget/Huddly.Device.Discovery.Usb.LibUsb@2.4.0
 - pkg:nuget/Huddly.Device.Discovery.Usb.LibUsb@2.4.1
 - pkg:nuget/Huddly.Device.Discovery.Usb.LibUsb@2.4.2

@@ -1289,6 +1289,8 @@
 - pkg:nuget/FunFair.BuildCheck.SolutionChecks@474.2.23.3036-main
 - pkg:nuget/FunFair.BuildCheck.SolutionChecks@474.2.23.3044-dotnet-sdk-11-0
 - pkg:nuget/FunFair.BuildCheck.SolutionChecks@474.2.23.3051-main
+- pkg:nuget/FunFair.BuildCheck.SolutionChecks@474.2.23.3055-main
+- pkg:nuget/FunFair.BuildCheck.SolutionChecks@474.2.23.3056-main
 - pkg:nuget/FunFair.BuildCheck.SolutionChecks@474.2.4.2013-main
 - pkg:nuget/FunFair.BuildCheck.SolutionChecks@474.2.4.2014-main
 - pkg:nuget/FunFair.BuildCheck.SolutionChecks@474.2.4.2034-main

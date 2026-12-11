@@ -8,6 +8,7 @@
 - pkg:nuget/Soenneker.DropboxSign.OpenApiClientUtil@11.0.239
 - pkg:nuget/Soenneker.DropboxSign.OpenApiClientUtil@11.0.247
 - pkg:nuget/Soenneker.DropboxSign.OpenApiClientUtil@11.0.249
+- pkg:nuget/Soenneker.DropboxSign.OpenApiClientUtil@11.0.258
 - pkg:nuget/Soenneker.DropboxSign.OpenApiClientUtil@4.0.1
 - pkg:nuget/Soenneker.DropboxSign.OpenApiClientUtil@4.0.10
 - pkg:nuget/Soenneker.DropboxSign.OpenApiClientUtil@4.0.100

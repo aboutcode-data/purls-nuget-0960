@@ -115,4 +115,9 @@
 - pkg:nuget/Cratis.Arc.Core@25.17.1
 - pkg:nuget/Cratis.Arc.Core@25.17.2
 - pkg:nuget/Cratis.Arc.Core@25.20.1
+- pkg:nuget/Cratis.Arc.Core@25.29.0
 - pkg:nuget/Cratis.Arc.Core@25.3.0
+- pkg:nuget/Cratis.Arc.Core@25.31.1
+- pkg:nuget/Cratis.Arc.Core@25.31.2
+- pkg:nuget/Cratis.Arc.Core@25.35.0
+- pkg:nuget/Cratis.Arc.Core@25.36.0

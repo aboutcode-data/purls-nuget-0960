@@ -79,4 +79,9 @@
 - pkg:nuget/Cratis.Stage.Rendering.Cratis@6.23.1
 - pkg:nuget/Cratis.Stage.Rendering.Cratis@6.29.1
 - pkg:nuget/Cratis.Stage.Rendering.Cratis@6.30.0
+- pkg:nuget/Cratis.Stage.Rendering.Cratis@6.38.0
+- pkg:nuget/Cratis.Stage.Rendering.Cratis@6.38.3
+- pkg:nuget/Cratis.Stage.Rendering.Cratis@6.38.4
+- pkg:nuget/Cratis.Stage.Rendering.Cratis@6.42.0
+- pkg:nuget/Cratis.Stage.Rendering.Cratis@6.45.0
 - pkg:nuget/Cratis.Stage.Rendering.Cratis@6.8.0

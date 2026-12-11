@@ -7,6 +7,7 @@
 - pkg:nuget/Elsa.Studio.Security@3.0.5
 - pkg:nuget/Elsa.Studio.Security@3.1.0
 - pkg:nuget/Elsa.Studio.Security@3.10.2
+- pkg:nuget/Elsa.Studio.Security@3.11.1
 - pkg:nuget/Elsa.Studio.Security@3.2.0
 - pkg:nuget/Elsa.Studio.Security@3.2.0-rc1
 - pkg:nuget/Elsa.Studio.Security@3.2.0-rc2

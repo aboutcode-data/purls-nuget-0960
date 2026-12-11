@@ -1,4 +1,5 @@
 - pkg:nuget/LiteBus.Transport.Amqp@7.0.0-preview.3
+- pkg:nuget/LiteBus.Transport.Amqp@8.0.0
 - pkg:nuget/LiteBus.Transport.Amqp@8.0.0-preview.12
 - pkg:nuget/LiteBus.Transport.Amqp@8.0.0-preview.2
 - pkg:nuget/LiteBus.Transport.Amqp@8.0.0-preview.3

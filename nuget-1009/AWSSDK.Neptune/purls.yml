@@ -1219,3 +1219,4 @@
 - pkg:nuget/AWSSDK.Neptune@4.0.5.7
 - pkg:nuget/AWSSDK.Neptune@4.0.6.3
 - pkg:nuget/AWSSDK.Neptune@4.1.1.3
+- pkg:nuget/AWSSDK.Neptune@4.1.1.4

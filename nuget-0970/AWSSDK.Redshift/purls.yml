@@ -1293,3 +1293,4 @@
 - pkg:nuget/AWSSDK.Redshift@4.0.7.3
 - pkg:nuget/AWSSDK.Redshift@4.1.1
 - pkg:nuget/AWSSDK.Redshift@4.1.1.3
+- pkg:nuget/AWSSDK.Redshift@4.1.1.4

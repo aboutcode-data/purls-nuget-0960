@@ -86,3 +86,5 @@
 - pkg:nuget/Credfeto.Database.Migrations.SqlServer@1.2.248.3097-main
 - pkg:nuget/Credfeto.Database.Migrations.SqlServer@1.2.248.3098-main
 - pkg:nuget/Credfeto.Database.Migrations.SqlServer@1.2.249.3107-main
+- pkg:nuget/Credfeto.Database.Migrations.SqlServer@1.2.250.3126-main
+- pkg:nuget/Credfeto.Database.Migrations.SqlServer@1.2.250.3127-main

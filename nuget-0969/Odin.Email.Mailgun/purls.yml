@@ -82,6 +82,7 @@
 - pkg:nuget/Odin.Email.Mailgun@0.9.120
 - pkg:nuget/Odin.Email.Mailgun@0.9.142
 - pkg:nuget/Odin.Email.Mailgun@0.9.144
+- pkg:nuget/Odin.Email.Mailgun@0.9.148
 - pkg:nuget/Odin.Email.Mailgun@0.9.53
 - pkg:nuget/Odin.Email.Mailgun@0.9.85
 - pkg:nuget/Odin.Email.Mailgun@1.0.0

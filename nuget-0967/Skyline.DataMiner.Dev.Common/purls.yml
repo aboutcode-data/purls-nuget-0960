@@ -211,6 +211,8 @@
 - pkg:nuget/Skyline.DataMiner.Dev.Common@10.5.9.1
 - pkg:nuget/Skyline.DataMiner.Dev.Common@10.5.9.2
 - pkg:nuget/Skyline.DataMiner.Dev.Common@10.6.0.1
+- pkg:nuget/Skyline.DataMiner.Dev.Common@10.6.0.10
 - pkg:nuget/Skyline.DataMiner.Dev.Common@10.6.0.9
 - pkg:nuget/Skyline.DataMiner.Dev.Common@10.6.12
 - pkg:nuget/Skyline.DataMiner.Dev.Common@10.6.3
+- pkg:nuget/Skyline.DataMiner.Dev.Common@10.7.1

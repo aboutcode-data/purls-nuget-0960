@@ -803,3 +803,4 @@
 - pkg:nuget/AWSSDK.OpenSearchService@4.0.3.4
 - pkg:nuget/AWSSDK.OpenSearchService@4.0.3.8
 - pkg:nuget/AWSSDK.OpenSearchService@4.1.0
+- pkg:nuget/AWSSDK.OpenSearchService@4.1.2

@@ -15,4 +15,5 @@
 - pkg:nuget/VisioForge.DotNet.Core.Redist.Shared.x86@2026.11.16
 - pkg:nuget/VisioForge.DotNet.Core.Redist.Shared.x86@2026.11.26
 - pkg:nuget/VisioForge.DotNet.Core.Redist.Shared.x86@2026.11.3
+- pkg:nuget/VisioForge.DotNet.Core.Redist.Shared.x86@2026.12.11
 - pkg:nuget/VisioForge.DotNet.Core.Redist.Shared.x86@2026.3.12

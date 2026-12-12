@@ -436,6 +436,7 @@
 - pkg:nuget/Pulumi.Consul@3.16.0-alpha.1794375776
 - pkg:nuget/Pulumi.Consul@3.16.0-alpha.1794548561
 - pkg:nuget/Pulumi.Consul@3.16.0-alpha.1796795161
+- pkg:nuget/Pulumi.Consul@3.16.0-alpha.1797002614
 - pkg:nuget/Pulumi.Consul@3.2.0
 - pkg:nuget/Pulumi.Consul@3.2.0-alpha.1622137351%2B519241d8
 - pkg:nuget/Pulumi.Consul@3.3.0

@@ -1291,6 +1291,11 @@
 - pkg:nuget/FunFair.BuildCheck.SolutionChecks@474.2.23.3051-main
 - pkg:nuget/FunFair.BuildCheck.SolutionChecks@474.2.23.3055-main
 - pkg:nuget/FunFair.BuildCheck.SolutionChecks@474.2.23.3056-main
+- pkg:nuget/FunFair.BuildCheck.SolutionChecks@474.2.24.3062-main
+- pkg:nuget/FunFair.BuildCheck.SolutionChecks@474.2.24.3063-main
+- pkg:nuget/FunFair.BuildCheck.SolutionChecks@474.2.24.3067-tool-rid-rules
+- pkg:nuget/FunFair.BuildCheck.SolutionChecks@474.2.24.3068-main
+- pkg:nuget/FunFair.BuildCheck.SolutionChecks@474.2.24.3078-main
 - pkg:nuget/FunFair.BuildCheck.SolutionChecks@474.2.4.2013-main
 - pkg:nuget/FunFair.BuildCheck.SolutionChecks@474.2.4.2014-main
 - pkg:nuget/FunFair.BuildCheck.SolutionChecks@474.2.4.2034-main

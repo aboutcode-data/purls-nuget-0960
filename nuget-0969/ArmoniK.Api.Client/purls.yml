@@ -2598,11 +2598,13 @@
 - pkg:nuget/ArmoniK.Api.Client@3.30.1-jfcppharmonizestringview.12.4c61b467
 - pkg:nuget/ArmoniK.Api.Client@3.30.1-jfcppworkergracefulshutdown.2.e8a0bc91
 - pkg:nuget/ArmoniK.Api.Client@3.30.1-renovateallminorpatch.1.858670e9
+- pkg:nuget/ArmoniK.Api.Client@3.30.1-renovateallminorpatch.14.9b768ff4
 - pkg:nuget/ArmoniK.Api.Client@3.30.1-renovateangularnpm.1.e5ce897f
 - pkg:nuget/ArmoniK.Api.Client@3.30.1-renovateangularnpm.12.15713e96
 - pkg:nuget/ArmoniK.Api.Client@3.30.1-renovategithubactions.1.57dc2134
 - pkg:nuget/ArmoniK.Api.Client@3.30.1-renovategithubactions.1.65cad9a0
 - pkg:nuget/ArmoniK.Api.Client@3.30.1-renovategithubactions.12.2f822f09
+- pkg:nuget/ArmoniK.Api.Client@3.30.1-renovategithubactions.14.46277619
 - pkg:nuget/ArmoniK.Api.Client@3.30.1-renovatejavamaven.1.76946328
 - pkg:nuget/ArmoniK.Api.Client@3.30.1-renovatemajorwebnpm.1.81360e71
 - pkg:nuget/ArmoniK.Api.Client@3.30.1-renovatenpmglobvulnerability.1.c9f88304
@@ -2615,6 +2617,7 @@
 - pkg:nuget/ArmoniK.Api.Client@3.30.1-renovatepypi.1.860ea312
 - pkg:nuget/ArmoniK.Api.Client@3.30.1-renovatepypi.1.f15790e1
 - pkg:nuget/ArmoniK.Api.Client@3.30.1-renovatepypi.10.9d37b096
+- pkg:nuget/ArmoniK.Api.Client@3.30.1-renovatepypi.14.cd888ef6
 - pkg:nuget/ArmoniK.Api.Client@3.4.0
 - pkg:nuget/ArmoniK.Api.Client@3.4.0-33036g7280e8c.36.7280e8c
 - pkg:nuget/ArmoniK.Api.Client@3.4.0-33037g7c81492.37.7c81492

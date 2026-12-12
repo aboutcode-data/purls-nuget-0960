@@ -181,3 +181,13 @@
 - pkg:nuget/FunFair.Test.Source.Generator@6.4.8.3003-nested-scope-st
 - pkg:nuget/FunFair.Test.Source.Generator@6.4.8.3004-nested-scope-st
 - pkg:nuget/FunFair.Test.Source.Generator@6.4.8.3096-pull-572-merge
+- pkg:nuget/FunFair.Test.Source.Generator@6.4.8.3104-main
+- pkg:nuget/FunFair.Test.Source.Generator@6.4.8.3105-lazy-logging-te
+- pkg:nuget/FunFair.Test.Source.Generator@6.4.8.3123-pull-576-merge
+- pkg:nuget/FunFair.Test.Source.Generator@6.4.8.3124-pull-575-merge
+- pkg:nuget/FunFair.Test.Source.Generator@6.4.8.3127-main
+- pkg:nuget/FunFair.Test.Source.Generator@6.4.8.3128-test-assembly-g
+- pkg:nuget/FunFair.Test.Source.Generator@6.4.8.3129-main
+- pkg:nuget/FunFair.Test.Source.Generator@6.4.8.3136-main
+- pkg:nuget/FunFair.Test.Source.Generator@6.4.9.3160-fake-handler-co
+- pkg:nuget/FunFair.Test.Source.Generator@6.4.9.3161-fake-handler-co

@@ -79,4 +79,6 @@
 - pkg:nuget/Cratis.Stage.Specifications@6.38.3
 - pkg:nuget/Cratis.Stage.Specifications@6.42.0
 - pkg:nuget/Cratis.Stage.Specifications@6.44.0
+- pkg:nuget/Cratis.Stage.Specifications@6.50.0
+- pkg:nuget/Cratis.Stage.Specifications@6.53.0
 - pkg:nuget/Cratis.Stage.Specifications@6.8.0

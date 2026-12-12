@@ -4,3 +4,4 @@
 - pkg:nuget/AsiBackbone.Signing.ManagedKey@3.0.0
 - pkg:nuget/AsiBackbone.Signing.ManagedKey@3.2.1
 - pkg:nuget/AsiBackbone.Signing.ManagedKey@7.5.3
+- pkg:nuget/AsiBackbone.Signing.ManagedKey@7.5.8

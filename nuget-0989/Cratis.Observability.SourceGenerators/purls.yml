@@ -1,0 +1,6 @@
+- pkg:nuget/Cratis.Observability.SourceGenerators@7.29.0
+- pkg:nuget/Cratis.Observability.SourceGenerators@7.30.1
+- pkg:nuget/Cratis.Observability.SourceGenerators@7.34.2
+- pkg:nuget/Cratis.Observability.SourceGenerators@7.35.0
+- pkg:nuget/Cratis.Observability.SourceGenerators@7.35.1
+- pkg:nuget/Cratis.Observability.SourceGenerators@7.37.0

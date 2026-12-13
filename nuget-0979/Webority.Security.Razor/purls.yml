@@ -26,3 +26,5 @@
 - pkg:nuget/Webority.Security.Razor@0.81.0
 - pkg:nuget/Webority.Security.Razor@0.86.0
 - pkg:nuget/Webority.Security.Razor@0.86.1
+- pkg:nuget/Webority.Security.Razor@0.88.0
+- pkg:nuget/Webority.Security.Razor@0.92.0

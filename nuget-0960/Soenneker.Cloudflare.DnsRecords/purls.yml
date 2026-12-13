@@ -17,6 +17,7 @@
 - pkg:nuget/Soenneker.Cloudflare.DnsRecords@11.0.650
 - pkg:nuget/Soenneker.Cloudflare.DnsRecords@11.0.655
 - pkg:nuget/Soenneker.Cloudflare.DnsRecords@11.0.656
+- pkg:nuget/Soenneker.Cloudflare.DnsRecords@11.0.659
 - pkg:nuget/Soenneker.Cloudflare.DnsRecords@3.0.1
 - pkg:nuget/Soenneker.Cloudflare.DnsRecords@3.0.10
 - pkg:nuget/Soenneker.Cloudflare.DnsRecords@3.0.100

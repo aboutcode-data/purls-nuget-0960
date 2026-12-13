@@ -20,6 +20,7 @@
 - pkg:nuget/Soenneker.GitHub.Repositories.Security@11.0.325
 - pkg:nuget/Soenneker.GitHub.Repositories.Security@11.0.329
 - pkg:nuget/Soenneker.GitHub.Repositories.Security@11.0.330
+- pkg:nuget/Soenneker.GitHub.Repositories.Security@11.0.334
 - pkg:nuget/Soenneker.GitHub.Repositories.Security@4.0.10
 - pkg:nuget/Soenneker.GitHub.Repositories.Security@4.0.105
 - pkg:nuget/Soenneker.GitHub.Repositories.Security@4.0.109

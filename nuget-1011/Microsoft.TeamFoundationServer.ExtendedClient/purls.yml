@@ -193,3 +193,4 @@
 - pkg:nuget/Microsoft.TeamFoundationServer.ExtendedClient@20.278.1-preview
 - pkg:nuget/Microsoft.TeamFoundationServer.ExtendedClient@20.282.1-preview
 - pkg:nuget/Microsoft.TeamFoundationServer.ExtendedClient@20.283.0-preview
+- pkg:nuget/Microsoft.TeamFoundationServer.ExtendedClient@20.283.2-preview

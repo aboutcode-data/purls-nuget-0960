@@ -105,6 +105,8 @@
 - pkg:nuget/Uno.WinUI.Composition.Skia@7.2.0-dev.17
 - pkg:nuget/Uno.WinUI.Composition.Skia@7.2.0-dev.19
 - pkg:nuget/Uno.WinUI.Composition.Skia@7.2.0-dev.21
+- pkg:nuget/Uno.WinUI.Composition.Skia@7.2.0-dev.215
+- pkg:nuget/Uno.WinUI.Composition.Skia@7.2.0-dev.245
 - pkg:nuget/Uno.WinUI.Composition.Skia@7.2.0-dev.36
 - pkg:nuget/Uno.WinUI.Composition.Skia@7.2.0-dev.37
 - pkg:nuget/Uno.WinUI.Composition.Skia@7.2.0-dev.39

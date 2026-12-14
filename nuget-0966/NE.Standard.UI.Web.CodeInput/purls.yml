@@ -15,6 +15,8 @@
 - pkg:nuget/NE.Standard.UI.Web.CodeInput@2.16.0
 - pkg:nuget/NE.Standard.UI.Web.CodeInput@2.17.3
 - pkg:nuget/NE.Standard.UI.Web.CodeInput@2.18.0
+- pkg:nuget/NE.Standard.UI.Web.CodeInput@2.19.1
+- pkg:nuget/NE.Standard.UI.Web.CodeInput@2.19.2
 - pkg:nuget/NE.Standard.UI.Web.CodeInput@2.2.0
 - pkg:nuget/NE.Standard.UI.Web.CodeInput@2.2.1
 - pkg:nuget/NE.Standard.UI.Web.CodeInput@2.3.0

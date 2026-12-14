@@ -16,6 +16,7 @@
 - pkg:nuget/Soenneker.GitHub.ClientUtil@11.0.846
 - pkg:nuget/Soenneker.GitHub.ClientUtil@11.0.851
 - pkg:nuget/Soenneker.GitHub.ClientUtil@11.0.853
+- pkg:nuget/Soenneker.GitHub.ClientUtil@11.0.861
 - pkg:nuget/Soenneker.GitHub.ClientUtil@3.0.1
 - pkg:nuget/Soenneker.GitHub.ClientUtil@3.0.10
 - pkg:nuget/Soenneker.GitHub.ClientUtil@3.0.100

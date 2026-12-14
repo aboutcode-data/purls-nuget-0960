@@ -1,5 +1,6 @@
 - pkg:nuget/FastBoot@1.0.0-preview.19
 - pkg:nuget/FastBoot@1.0.0-preview.22
+- pkg:nuget/FastBoot@1.0.0-preview.23
 - pkg:nuget/FastBoot@1.0.0-preview1
 - pkg:nuget/FastBoot@1.0.0-preview10
 - pkg:nuget/FastBoot@1.0.0-preview11

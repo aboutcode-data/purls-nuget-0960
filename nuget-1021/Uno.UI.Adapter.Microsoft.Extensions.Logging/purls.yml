@@ -3507,6 +3507,9 @@
 - pkg:nuget/Uno.UI.Adapter.Microsoft.Extensions.Logging@7.2.0-dev.21
 - pkg:nuget/Uno.UI.Adapter.Microsoft.Extensions.Logging@7.2.0-dev.215
 - pkg:nuget/Uno.UI.Adapter.Microsoft.Extensions.Logging@7.2.0-dev.245
+- pkg:nuget/Uno.UI.Adapter.Microsoft.Extensions.Logging@7.2.0-dev.257
+- pkg:nuget/Uno.UI.Adapter.Microsoft.Extensions.Logging@7.2.0-dev.259
+- pkg:nuget/Uno.UI.Adapter.Microsoft.Extensions.Logging@7.2.0-dev.261
 - pkg:nuget/Uno.UI.Adapter.Microsoft.Extensions.Logging@7.2.0-dev.36
 - pkg:nuget/Uno.UI.Adapter.Microsoft.Extensions.Logging@7.2.0-dev.37
 - pkg:nuget/Uno.UI.Adapter.Microsoft.Extensions.Logging@7.2.0-dev.39

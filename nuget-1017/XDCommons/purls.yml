@@ -467,3 +467,5 @@
 - pkg:nuget/XDCommons@2610.103.2
 - pkg:nuget/XDCommons@2610.104.0
 - pkg:nuget/XDCommons@2610.2.3
+- pkg:nuget/XDCommons@2612.0.0
+- pkg:nuget/XDCommons@2612.0.1

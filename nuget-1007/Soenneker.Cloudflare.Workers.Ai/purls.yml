@@ -21,6 +21,9 @@
 - pkg:nuget/Soenneker.Cloudflare.Workers.Ai@11.0.201
 - pkg:nuget/Soenneker.Cloudflare.Workers.Ai@11.0.202
 - pkg:nuget/Soenneker.Cloudflare.Workers.Ai@11.0.206
+- pkg:nuget/Soenneker.Cloudflare.Workers.Ai@11.0.212
+- pkg:nuget/Soenneker.Cloudflare.Workers.Ai@11.0.220
+- pkg:nuget/Soenneker.Cloudflare.Workers.Ai@11.0.224
 - pkg:nuget/Soenneker.Cloudflare.Workers.Ai@11.0.85
 - pkg:nuget/Soenneker.Cloudflare.Workers.Ai@11.0.92
 - pkg:nuget/Soenneker.Cloudflare.Workers.Ai@11.0.97

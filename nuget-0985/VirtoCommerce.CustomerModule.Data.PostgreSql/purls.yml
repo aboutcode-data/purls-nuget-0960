@@ -14,6 +14,7 @@
 - pkg:nuget/VirtoCommerce.CustomerModule.Data.PostgreSql@3.1021.0-alpha.1001-vcst-5603-member-resolver-cache-accessor
 - pkg:nuget/VirtoCommerce.CustomerModule.Data.PostgreSql@3.1022.0
 - pkg:nuget/VirtoCommerce.CustomerModule.Data.PostgreSql@3.1029.1
+- pkg:nuget/VirtoCommerce.CustomerModule.Data.PostgreSql@3.1029.4
 - pkg:nuget/VirtoCommerce.CustomerModule.Data.PostgreSql@3.1031.0
 - pkg:nuget/VirtoCommerce.CustomerModule.Data.PostgreSql@3.1034.0
 - pkg:nuget/VirtoCommerce.CustomerModule.Data.PostgreSql@3.1037.0

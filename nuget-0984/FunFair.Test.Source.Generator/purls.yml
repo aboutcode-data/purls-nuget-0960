@@ -191,3 +191,16 @@
 - pkg:nuget/FunFair.Test.Source.Generator@6.4.8.3136-main
 - pkg:nuget/FunFair.Test.Source.Generator@6.4.9.3160-fake-handler-co
 - pkg:nuget/FunFair.Test.Source.Generator@6.4.9.3161-fake-handler-co
+- pkg:nuget/FunFair.Test.Source.Generator@6.4.9.3176-main
+- pkg:nuget/FunFair.Test.Source.Generator@6.4.9.3177-hoist-test-allo
+- pkg:nuget/FunFair.Test.Source.Generator@6.4.9.3184-dedupe-logging
+- pkg:nuget/FunFair.Test.Source.Generator@6.4.9.3185-main
+- pkg:nuget/FunFair.Test.Source.Generator@6.4.9.3186-dedupe-logging
+- pkg:nuget/FunFair.Test.Source.Generator@6.4.9.3187-main
+- pkg:nuget/FunFair.Test.Source.Generator@6.4.9.3195-dispatcher-case
+- pkg:nuget/FunFair.Test.Source.Generator@6.4.9.3197-dispatcher-case
+- pkg:nuget/FunFair.Test.Source.Generator@6.4.9.3198-main
+- pkg:nuget/FunFair.Test.Source.Generator@6.4.9.3199-pull-585-merge
+- pkg:nuget/FunFair.Test.Source.Generator@6.4.9.3205-main
+- pkg:nuget/FunFair.Test.Source.Generator@6.4.9.3209-main
+- pkg:nuget/FunFair.Test.Source.Generator@6.4.9.3210-main

@@ -15,6 +15,8 @@
 - pkg:nuget/Soenneker.Cosmos.Repositories.General@11.0.867
 - pkg:nuget/Soenneker.Cosmos.Repositories.General@11.0.869
 - pkg:nuget/Soenneker.Cosmos.Repositories.General@11.0.880
+- pkg:nuget/Soenneker.Cosmos.Repositories.General@11.0.891
+- pkg:nuget/Soenneker.Cosmos.Repositories.General@11.0.894
 - pkg:nuget/Soenneker.Cosmos.Repositories.General@3.0.1
 - pkg:nuget/Soenneker.Cosmos.Repositories.General@3.0.10
 - pkg:nuget/Soenneker.Cosmos.Repositories.General@3.0.100

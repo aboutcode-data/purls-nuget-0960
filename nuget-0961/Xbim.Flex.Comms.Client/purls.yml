@@ -273,3 +273,4 @@
 - pkg:nuget/Xbim.Flex.Comms.Client@2.0.552
 - pkg:nuget/Xbim.Flex.Comms.Client@2.0.569-id-v3-client
 - pkg:nuget/Xbim.Flex.Comms.Client@2.0.571
+- pkg:nuget/Xbim.Flex.Comms.Client@2.0.588

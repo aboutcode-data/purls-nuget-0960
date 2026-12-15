@@ -11,6 +11,10 @@
 - pkg:nuget/Soenneker.Ups.HttpClients@11.0.205
 - pkg:nuget/Soenneker.Ups.HttpClients@11.0.209
 - pkg:nuget/Soenneker.Ups.HttpClients@11.0.215
+- pkg:nuget/Soenneker.Ups.HttpClients@11.0.220
+- pkg:nuget/Soenneker.Ups.HttpClients@11.0.222
+- pkg:nuget/Soenneker.Ups.HttpClients@11.0.224
+- pkg:nuget/Soenneker.Ups.HttpClients@11.0.225
 - pkg:nuget/Soenneker.Ups.HttpClients@4.0.1
 - pkg:nuget/Soenneker.Ups.HttpClients@4.0.102
 - pkg:nuget/Soenneker.Ups.HttpClients@4.0.111

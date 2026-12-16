@@ -1238,3 +1238,4 @@
 - pkg:nuget/AWSSDK.XRay@4.0.3.30
 - pkg:nuget/AWSSDK.XRay@4.0.4.3
 - pkg:nuget/AWSSDK.XRay@4.1.0.6
+- pkg:nuget/AWSSDK.XRay@4.1.100

@@ -205,6 +205,8 @@
 - pkg:nuget/Soenneker.Cosmos.Container.Setup@11.0.2584
 - pkg:nuget/Soenneker.Cosmos.Container.Setup@11.0.2586
 - pkg:nuget/Soenneker.Cosmos.Container.Setup@11.0.2588
+- pkg:nuget/Soenneker.Cosmos.Container.Setup@11.0.2599
+- pkg:nuget/Soenneker.Cosmos.Container.Setup@11.0.2600
 - pkg:nuget/Soenneker.Cosmos.Container.Setup@2.0.1
 - pkg:nuget/Soenneker.Cosmos.Container.Setup@2.0.193
 - pkg:nuget/Soenneker.Cosmos.Container.Setup@2.0.194

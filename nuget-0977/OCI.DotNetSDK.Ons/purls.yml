@@ -60,6 +60,7 @@
 - pkg:nuget/OCI.DotNetSDK.Ons@15.0.0
 - pkg:nuget/OCI.DotNetSDK.Ons@15.1.0
 - pkg:nuget/OCI.DotNetSDK.Ons@15.2.0
+- pkg:nuget/OCI.DotNetSDK.Ons@156.0.0
 - pkg:nuget/OCI.DotNetSDK.Ons@16.0.0
 - pkg:nuget/OCI.DotNetSDK.Ons@17.0.0
 - pkg:nuget/OCI.DotNetSDK.Ons@17.1.0

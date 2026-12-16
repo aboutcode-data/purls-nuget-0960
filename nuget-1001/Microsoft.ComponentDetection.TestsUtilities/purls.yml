@@ -117,3 +117,4 @@
 - pkg:nuget/Microsoft.ComponentDetection.TestsUtilities@8.0.7
 - pkg:nuget/Microsoft.ComponentDetection.TestsUtilities@8.0.8
 - pkg:nuget/Microsoft.ComponentDetection.TestsUtilities@9.1.1
+- pkg:nuget/Microsoft.ComponentDetection.TestsUtilities@9.1.2

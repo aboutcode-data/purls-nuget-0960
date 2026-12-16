@@ -1,6 +1,7 @@
 - pkg:nuget/Aioros.Features.HotReload@0.1.0-preview.1
 - pkg:nuget/Aioros.Features.HotReload@0.1.0-preview.13
 - pkg:nuget/Aioros.Features.HotReload@0.1.0-preview.17
+- pkg:nuget/Aioros.Features.HotReload@0.1.0-preview.18
 - pkg:nuget/Aioros.Features.HotReload@0.1.0-preview.3
 - pkg:nuget/Aioros.Features.HotReload@0.1.0-preview.5
 - pkg:nuget/Aioros.Features.HotReload@0.1.0-preview.9

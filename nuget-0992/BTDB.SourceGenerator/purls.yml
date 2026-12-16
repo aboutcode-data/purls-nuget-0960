@@ -115,3 +115,5 @@
 - pkg:nuget/BTDB.SourceGenerator@35.3.8
 - pkg:nuget/BTDB.SourceGenerator@35.8.0
 - pkg:nuget/BTDB.SourceGenerator@36.14.0
+- pkg:nuget/BTDB.SourceGenerator@36.16.1
+- pkg:nuget/BTDB.SourceGenerator@36.17.0

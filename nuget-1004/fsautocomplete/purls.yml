@@ -91,3 +91,4 @@
 - pkg:nuget/fsautocomplete@0.78.5
 - pkg:nuget/fsautocomplete@0.79.2
 - pkg:nuget/fsautocomplete@0.80.0
+- pkg:nuget/fsautocomplete@0.88.1

@@ -167,5 +167,6 @@
 - pkg:nuget/Akka.Persistence.Query@1.5.76
 - pkg:nuget/Akka.Persistence.Query@1.5.8
 - pkg:nuget/Akka.Persistence.Query@1.5.9
+- pkg:nuget/Akka.Persistence.Query@1.6.0-beta10
 - pkg:nuget/Akka.Persistence.Query@1.6.0-beta7
 - pkg:nuget/Akka.Persistence.Query@1.6.0-beta9

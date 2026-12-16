@@ -6,6 +6,9 @@
 - pkg:nuget/Soenneker.AdaptiveCard.Util@11.0.784
 - pkg:nuget/Soenneker.AdaptiveCard.Util@11.0.792
 - pkg:nuget/Soenneker.AdaptiveCard.Util@11.0.807
+- pkg:nuget/Soenneker.AdaptiveCard.Util@11.0.813
+- pkg:nuget/Soenneker.AdaptiveCard.Util@11.0.818
+- pkg:nuget/Soenneker.AdaptiveCard.Util@11.0.821
 - pkg:nuget/Soenneker.AdaptiveCard.Util@3.0.1
 - pkg:nuget/Soenneker.AdaptiveCard.Util@3.0.10
 - pkg:nuget/Soenneker.AdaptiveCard.Util@3.0.100

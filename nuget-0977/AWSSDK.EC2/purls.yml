@@ -1570,6 +1570,7 @@
 - pkg:nuget/AWSSDK.EC2@4.0.88.2
 - pkg:nuget/AWSSDK.EC2@4.0.9
 - pkg:nuget/AWSSDK.EC2@4.0.93
+- pkg:nuget/AWSSDK.EC2@4.1.100
 - pkg:nuget/AWSSDK.EC2@4.1.6
 - pkg:nuget/AWSSDK.EC2@4.1.8
 - pkg:nuget/AWSSDK.EC2@4.1.9

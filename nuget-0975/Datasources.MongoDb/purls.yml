@@ -5,3 +5,4 @@
 - pkg:nuget/Datasources.MongoDb@0.1.82
 - pkg:nuget/Datasources.MongoDb@0.1.85
 - pkg:nuget/Datasources.MongoDb@0.1.87
+- pkg:nuget/Datasources.MongoDb@0.1.93

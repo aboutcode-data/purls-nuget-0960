@@ -26,6 +26,7 @@
 - pkg:nuget/Soenneker.Blazor.Utils.ResourceLoader@11.0.1962
 - pkg:nuget/Soenneker.Blazor.Utils.ResourceLoader@11.0.1971
 - pkg:nuget/Soenneker.Blazor.Utils.ResourceLoader@11.0.1976
+- pkg:nuget/Soenneker.Blazor.Utils.ResourceLoader@11.0.1979
 - pkg:nuget/Soenneker.Blazor.Utils.ResourceLoader@2.1.1
 - pkg:nuget/Soenneker.Blazor.Utils.ResourceLoader@2.1.10
 - pkg:nuget/Soenneker.Blazor.Utils.ResourceLoader@2.1.100

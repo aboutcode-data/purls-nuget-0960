@@ -8,5 +8,6 @@
 - pkg:nuget/ExperimentFramework.Dashboard.UI@0.23.36
 - pkg:nuget/ExperimentFramework.Dashboard.UI@0.23.38
 - pkg:nuget/ExperimentFramework.Dashboard.UI@0.23.39
+- pkg:nuget/ExperimentFramework.Dashboard.UI@0.23.42
 - pkg:nuget/ExperimentFramework.Dashboard.UI@0.23.8
 - pkg:nuget/ExperimentFramework.Dashboard.UI@0.23.9

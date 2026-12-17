@@ -504,6 +504,7 @@
 - pkg:nuget/DisCatSharp@10.7.1-nightly-037
 - pkg:nuget/DisCatSharp@10.7.1-nightly-040
 - pkg:nuget/DisCatSharp@10.7.1-nightly-041
+- pkg:nuget/DisCatSharp@10.7.1-nightly-050
 - pkg:nuget/DisCatSharp@9.5.8
 - pkg:nuget/DisCatSharp@9.5.8-nightly-00003
 - pkg:nuget/DisCatSharp@9.5.8-nightly-00004

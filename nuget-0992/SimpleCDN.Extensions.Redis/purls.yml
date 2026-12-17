@@ -20,3 +20,4 @@
 - pkg:nuget/SimpleCDN.Extensions.Redis@1.0.5
 - pkg:nuget/SimpleCDN.Extensions.Redis@1.1.0
 - pkg:nuget/SimpleCDN.Extensions.Redis@1.1.0-pre2
+- pkg:nuget/SimpleCDN.Extensions.Redis@2.0.0

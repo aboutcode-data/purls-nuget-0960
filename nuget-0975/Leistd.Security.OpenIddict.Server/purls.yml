@@ -28,6 +28,7 @@
 - pkg:nuget/Leistd.Security.OpenIddict.Server@2.1.0-beta.154
 - pkg:nuget/Leistd.Security.OpenIddict.Server@2.1.0-beta.158
 - pkg:nuget/Leistd.Security.OpenIddict.Server@2.1.0-beta.166
+- pkg:nuget/Leistd.Security.OpenIddict.Server@2.1.0-beta.215
 - pkg:nuget/Leistd.Security.OpenIddict.Server@2.1.0-beta.61
 - pkg:nuget/Leistd.Security.OpenIddict.Server@2.1.0-beta.92
 - pkg:nuget/Leistd.Security.OpenIddict.Server@2.1.0-beta.94

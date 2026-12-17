@@ -291,7 +291,10 @@
 - pkg:nuget/CW.Assistant.Extensions.Revit.2023@26.12.0-PullRequest1908.278.68998
 - pkg:nuget/CW.Assistant.Extensions.Revit.2023@26.12.0-PullRequest1908.278.69014
 - pkg:nuget/CW.Assistant.Extensions.Revit.2023@26.12.0-PullRequest1909.276.69013
+- pkg:nuget/CW.Assistant.Extensions.Revit.2023@26.12.0-PullRequest1909.282.69053
 - pkg:nuget/CW.Assistant.Extensions.Revit.2023@26.12.0-PullRequest1912.276.69011
+- pkg:nuget/CW.Assistant.Extensions.Revit.2023@26.12.0-PullRequest1929.283.69076
+- pkg:nuget/CW.Assistant.Extensions.Revit.2023@26.12.0-PullRequest1936.287.69110
 - pkg:nuget/CW.Assistant.Extensions.Revit.2023@26.12.0-PullRequest702.9.67464
 - pkg:nuget/CW.Assistant.Extensions.Revit.2023@26.12.0-PullRequest702.9.67482
 - pkg:nuget/CW.Assistant.Extensions.Revit.2023@26.12.0-PullRequest853.485.67790
@@ -314,6 +317,7 @@
 - pkg:nuget/CW.Assistant.Extensions.Revit.2023@26.12.0-beta.236.68588
 - pkg:nuget/CW.Assistant.Extensions.Revit.2023@26.12.0-beta.258.68632
 - pkg:nuget/CW.Assistant.Extensions.Revit.2023@26.12.0-beta.273.68898
+- pkg:nuget/CW.Assistant.Extensions.Revit.2023@26.12.0-beta.282.69070
 - pkg:nuget/CW.Assistant.Extensions.Revit.2023@26.13.0-PullRequest1269.56.68579
 - pkg:nuget/CW.Assistant.Extensions.Revit.2023@26.13.0-PullRequest1630.159.68488
 - pkg:nuget/CW.Assistant.Extensions.Revit.2023@26.13.0-PullRequest1630.169.68634
@@ -364,9 +368,11 @@
 - pkg:nuget/CW.Assistant.Extensions.Revit.2023@26.13.0-PullRequest1890.62.68999
 - pkg:nuget/CW.Assistant.Extensions.Revit.2023@26.13.0-PullRequest1899.45.68932
 - pkg:nuget/CW.Assistant.Extensions.Revit.2023@26.13.0-PullRequest1899.61.69019
+- pkg:nuget/CW.Assistant.Extensions.Revit.2023@26.13.0-PullRequest1899.85.69066
 - pkg:nuget/CW.Assistant.Extensions.Revit.2023@26.13.0-PullRequest1900.46.68935
 - pkg:nuget/CW.Assistant.Extensions.Revit.2023@26.13.0-PullRequest1900.50.68952
 - pkg:nuget/CW.Assistant.Extensions.Revit.2023@26.13.0-PullRequest1901.40.68934
+- pkg:nuget/CW.Assistant.Extensions.Revit.2023@26.13.0-PullRequest1930.62.69095
 - pkg:nuget/CW.Assistant.Extensions.Revit.2023@26.13.0-PullRequest853.616.68581
 - pkg:nuget/CW.Assistant.Extensions.Revit.2023@26.13.0-PullRequest853.623.68601
 - pkg:nuget/CW.Assistant.Extensions.Revit.2023@26.13.0-alpha.14.68696
@@ -375,6 +381,7 @@
 - pkg:nuget/CW.Assistant.Extensions.Revit.2023@26.13.0-alpha.4.68571
 - pkg:nuget/CW.Assistant.Extensions.Revit.2023@26.13.0-alpha.40.68953
 - pkg:nuget/CW.Assistant.Extensions.Revit.2023@26.13.0-alpha.47.69002
+- pkg:nuget/CW.Assistant.Extensions.Revit.2023@26.13.0-alpha.56.69072
 - pkg:nuget/CW.Assistant.Extensions.Revit.2023@26.13.0-sbom-tools.1.68778
 - pkg:nuget/CW.Assistant.Extensions.Revit.2023@26.2.0-PullRequest55.5048
 - pkg:nuget/CW.Assistant.Extensions.Revit.2023@26.2.0-alpha.1063240

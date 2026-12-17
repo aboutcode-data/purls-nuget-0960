@@ -1,3 +1,5 @@
+- pkg:nuget/Soenneker.LaunchDarkly.OpenApiClient@11.0.103
+- pkg:nuget/Soenneker.LaunchDarkly.OpenApiClient@11.0.104
 - pkg:nuget/Soenneker.LaunchDarkly.OpenApiClient@11.0.63
 - pkg:nuget/Soenneker.LaunchDarkly.OpenApiClient@11.0.64
 - pkg:nuget/Soenneker.LaunchDarkly.OpenApiClient@11.0.66

@@ -60,6 +60,7 @@
 - pkg:nuget/VirtoCommerce.Platform.Data.MySql@3.1107.0
 - pkg:nuget/VirtoCommerce.Platform.Data.MySql@3.1109.0
 - pkg:nuget/VirtoCommerce.Platform.Data.MySql@3.1113.0
+- pkg:nuget/VirtoCommerce.Platform.Data.MySql@3.1116.0
 - pkg:nuget/VirtoCommerce.Platform.Data.MySql@3.264.0
 - pkg:nuget/VirtoCommerce.Platform.Data.MySql@3.264.0-alpha.12523
 - pkg:nuget/VirtoCommerce.Platform.Data.MySql@3.264.1

@@ -18,6 +18,7 @@
 - pkg:nuget/Soenneker.HubSpot.OpenApiClientUtil@11.0.418
 - pkg:nuget/Soenneker.HubSpot.OpenApiClientUtil@11.0.425
 - pkg:nuget/Soenneker.HubSpot.OpenApiClientUtil@11.0.429
+- pkg:nuget/Soenneker.HubSpot.OpenApiClientUtil@11.0.434
 - pkg:nuget/Soenneker.HubSpot.OpenApiClientUtil@4.0.103
 - pkg:nuget/Soenneker.HubSpot.OpenApiClientUtil@4.0.109
 - pkg:nuget/Soenneker.HubSpot.OpenApiClientUtil@4.0.111

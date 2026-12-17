@@ -262,3 +262,6 @@
 - pkg:nuget/OpenTAP.Runner.Client@4.4.0-beta.4%2Be1c3d822
 - pkg:nuget/OpenTAP.Runner.Client@4.4.0-beta.8%2Ba41372ad
 - pkg:nuget/OpenTAP.Runner.Client@4.4.0-beta.9%2B4b30ecce
+- pkg:nuget/OpenTAP.Runner.Client@4.4.0-rc.1%2Be3848f32
+- pkg:nuget/OpenTAP.Runner.Client@4.5.0-beta.1%2Bde3dfd6b
+- pkg:nuget/OpenTAP.Runner.Client@4.5.0-beta.4%2B38911ef4

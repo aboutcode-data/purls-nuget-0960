@@ -204,3 +204,4 @@
 - pkg:nuget/TouchSocket.Hosting@4.3.10
 - pkg:nuget/TouchSocket.Hosting@4.3.4
 - pkg:nuget/TouchSocket.Hosting@5.0.0-beta.28
+- pkg:nuget/TouchSocket.Hosting@5.0.0-beta.516

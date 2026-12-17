@@ -13,5 +13,8 @@
 - pkg:nuget/OBotGovernance@26.9.21
 - pkg:nuget/OBotGovernance@26.9.29
 - pkg:nuget/OBotGovernance@27.0.1
+- pkg:nuget/OBotGovernance@27.0.11
+- pkg:nuget/OBotGovernance@27.0.12
+- pkg:nuget/OBotGovernance@27.0.13
 - pkg:nuget/OBotGovernance@27.0.3
 - pkg:nuget/OBotGovernance@27.0.5

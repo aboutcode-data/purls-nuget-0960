@@ -191,3 +191,4 @@
 - pkg:nuget/MimeKit@4.8.0
 - pkg:nuget/MimeKit@4.9.0
 - pkg:nuget/MimeKit@5.0.0
+- pkg:nuget/MimeKit@5.1.1

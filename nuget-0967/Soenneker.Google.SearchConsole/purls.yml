@@ -1,5 +1,7 @@
 - pkg:nuget/Soenneker.Google.SearchConsole@11.0.102
 - pkg:nuget/Soenneker.Google.SearchConsole@11.0.104
+- pkg:nuget/Soenneker.Google.SearchConsole@11.0.109
+- pkg:nuget/Soenneker.Google.SearchConsole@11.0.110
 - pkg:nuget/Soenneker.Google.SearchConsole@11.0.34
 - pkg:nuget/Soenneker.Google.SearchConsole@11.0.44
 - pkg:nuget/Soenneker.Google.SearchConsole@11.0.45

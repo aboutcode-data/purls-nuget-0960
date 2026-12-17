@@ -177,3 +177,4 @@
 - pkg:nuget/GeneXus.StoreManager@1.37.23
 - pkg:nuget/GeneXus.StoreManager@1.38.15
 - pkg:nuget/GeneXus.StoreManager@1.39.4
+- pkg:nuget/GeneXus.StoreManager@1.5.20

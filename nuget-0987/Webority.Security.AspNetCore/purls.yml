@@ -1,3 +1,4 @@
+- pkg:nuget/Webority.Security.AspNetCore@0.101.1
 - pkg:nuget/Webority.Security.AspNetCore@0.19.0
 - pkg:nuget/Webority.Security.AspNetCore@0.25.0
 - pkg:nuget/Webority.Security.AspNetCore@0.32.0

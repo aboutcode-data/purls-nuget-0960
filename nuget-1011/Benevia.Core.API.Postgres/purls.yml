@@ -128,6 +128,9 @@
 - pkg:nuget/Benevia.Core.API.Postgres@0.10.5-ci.898
 - pkg:nuget/Benevia.Core.API.Postgres@0.10.5-ci.905
 - pkg:nuget/Benevia.Core.API.Postgres@0.10.5-ci.906
+- pkg:nuget/Benevia.Core.API.Postgres@0.10.5-ci.911
+- pkg:nuget/Benevia.Core.API.Postgres@0.10.5-ci.912
+- pkg:nuget/Benevia.Core.API.Postgres@0.10.5-ci.914
 - pkg:nuget/Benevia.Core.API.Postgres@0.8.1
 - pkg:nuget/Benevia.Core.API.Postgres@0.8.1-ci.12
 - pkg:nuget/Benevia.Core.API.Postgres@0.8.3

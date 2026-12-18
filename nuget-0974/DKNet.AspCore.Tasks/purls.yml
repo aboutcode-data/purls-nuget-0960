@@ -5,6 +5,7 @@
 - pkg:nuget/DKNet.AspCore.Tasks@10.1.20
 - pkg:nuget/DKNet.AspCore.Tasks@10.1.9
 - pkg:nuget/DKNet.AspCore.Tasks@13.3.0
+- pkg:nuget/DKNet.AspCore.Tasks@13.4.0
 - pkg:nuget/DKNet.AspCore.Tasks@9.0.41
 - pkg:nuget/DKNet.AspCore.Tasks@9.0.42
 - pkg:nuget/DKNet.AspCore.Tasks@9.5.13

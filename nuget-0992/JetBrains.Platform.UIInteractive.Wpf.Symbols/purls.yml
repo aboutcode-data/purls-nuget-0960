@@ -137,6 +137,7 @@
 - pkg:nuget/JetBrains.Platform.UIInteractive.Wpf.Symbols@262.0.20261030.12655
 - pkg:nuget/JetBrains.Platform.UIInteractive.Wpf.Symbols@262.0.20261116.82835
 - pkg:nuget/JetBrains.Platform.UIInteractive.Wpf.Symbols@262.0.20261122.81134
+- pkg:nuget/JetBrains.Platform.UIInteractive.Wpf.Symbols@262.0.20261217.201
 - pkg:nuget/JetBrains.Platform.UIInteractive.Wpf.Symbols@263.0.20260924.182804-eap04
 - pkg:nuget/JetBrains.Platform.UIInteractive.Wpf.Symbols@263.0.20261015.214124-eap07
 - pkg:nuget/JetBrains.Platform.UIInteractive.Wpf.Symbols@263.0.20261023.71039-eap08
@@ -145,3 +146,4 @@
 - pkg:nuget/JetBrains.Platform.UIInteractive.Wpf.Symbols@263.0.20261118.32606
 - pkg:nuget/JetBrains.Platform.UIInteractive.Wpf.Symbols@263.0.20261122.191247
 - pkg:nuget/JetBrains.Platform.UIInteractive.Wpf.Symbols@263.0.20261205.122819
+- pkg:nuget/JetBrains.Platform.UIInteractive.Wpf.Symbols@263.0.20261217.60331

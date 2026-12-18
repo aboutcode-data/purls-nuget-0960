@@ -117,6 +117,8 @@
 - pkg:nuget/Uno.WinUI.Runtime.Headless@7.2.0-dev.331
 - pkg:nuget/Uno.WinUI.Runtime.Headless@7.2.0-dev.35
 - pkg:nuget/Uno.WinUI.Runtime.Headless@7.2.0-dev.36
+- pkg:nuget/Uno.WinUI.Runtime.Headless@7.2.0-dev.363
+- pkg:nuget/Uno.WinUI.Runtime.Headless@7.2.0-dev.364
 - pkg:nuget/Uno.WinUI.Runtime.Headless@7.2.0-dev.37
 - pkg:nuget/Uno.WinUI.Runtime.Headless@7.2.0-dev.39
 - pkg:nuget/Uno.WinUI.Runtime.Headless@7.2.0-dev.40

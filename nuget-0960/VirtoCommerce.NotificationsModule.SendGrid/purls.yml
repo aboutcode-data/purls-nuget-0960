@@ -13,6 +13,7 @@
 - pkg:nuget/VirtoCommerce.NotificationsModule.SendGrid@3.1022.0
 - pkg:nuget/VirtoCommerce.NotificationsModule.SendGrid@3.1025.0
 - pkg:nuget/VirtoCommerce.NotificationsModule.SendGrid@3.1026.0
+- pkg:nuget/VirtoCommerce.NotificationsModule.SendGrid@3.1027.0
 - pkg:nuget/VirtoCommerce.NotificationsModule.SendGrid@3.16.0
 - pkg:nuget/VirtoCommerce.NotificationsModule.SendGrid@3.16.0-alpha.179
 - pkg:nuget/VirtoCommerce.NotificationsModule.SendGrid@3.16.0-alpha.180

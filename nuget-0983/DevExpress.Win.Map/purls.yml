@@ -16,3 +16,5 @@
 - pkg:nuget/DevExpress.Win.Map@26.1.6
 - pkg:nuget/DevExpress.Win.Map@26.1.6-pre-26277
 - pkg:nuget/DevExpress.Win.Map@26.1.6-pre-26304
+- pkg:nuget/DevExpress.Win.Map@26.2.2-beta
+- pkg:nuget/DevExpress.Win.Map@26.2.3

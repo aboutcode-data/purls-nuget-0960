@@ -16,3 +16,5 @@
 - pkg:nuget/DevExpress.ExpressApp.MultiTenancy.AspNetCore.EFCore.de@26.1.6-pre-26270
 - pkg:nuget/DevExpress.ExpressApp.MultiTenancy.AspNetCore.EFCore.de@26.1.6-pre-26304
 - pkg:nuget/DevExpress.ExpressApp.MultiTenancy.AspNetCore.EFCore.de@26.1.8-pre-26343
+- pkg:nuget/DevExpress.ExpressApp.MultiTenancy.AspNetCore.EFCore.de@26.2.2-beta
+- pkg:nuget/DevExpress.ExpressApp.MultiTenancy.AspNetCore.EFCore.de@26.2.3

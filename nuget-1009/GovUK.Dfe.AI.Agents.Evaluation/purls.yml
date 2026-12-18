@@ -30,3 +30,6 @@
 - pkg:nuget/GovUK.Dfe.AI.Agents.Evaluation@0.0.6-prerelease.13
 - pkg:nuget/GovUK.Dfe.AI.Agents.Evaluation@0.0.6-prerelease.20
 - pkg:nuget/GovUK.Dfe.AI.Agents.Evaluation@0.0.6-prerelease.97
+- pkg:nuget/GovUK.Dfe.AI.Agents.Evaluation@0.0.8
+- pkg:nuget/GovUK.Dfe.AI.Agents.Evaluation@0.0.8-prerelease.14
+- pkg:nuget/GovUK.Dfe.AI.Agents.Evaluation@0.0.8-prerelease.9

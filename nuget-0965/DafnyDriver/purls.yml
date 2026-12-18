@@ -575,6 +575,7 @@
 - pkg:nuget/DafnyDriver@4.11.1-nightly-2026-12-13-2914c3b
 - pkg:nuget/DafnyDriver@4.11.1-nightly-2026-12-14-2914c3b
 - pkg:nuget/DafnyDriver@4.11.1-nightly-2026-12-15-b4a6fcc
+- pkg:nuget/DafnyDriver@4.11.1-nightly-2026-12-17-f0e6a5e
 - pkg:nuget/DafnyDriver@4.2.0
 - pkg:nuget/DafnyDriver@4.2.0-nightly-2023-07-21-ab6de06
 - pkg:nuget/DafnyDriver@4.2.0-nightly-2023-07-22-4df078a

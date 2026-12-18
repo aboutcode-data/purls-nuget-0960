@@ -9,3 +9,5 @@
 - pkg:nuget/DevExpress.Scaffolding.EFCore.es@26.1.6-pre-26277
 - pkg:nuget/DevExpress.Scaffolding.EFCore.es@26.1.6-pre-26304
 - pkg:nuget/DevExpress.Scaffolding.EFCore.es@26.1.8-pre-26343
+- pkg:nuget/DevExpress.Scaffolding.EFCore.es@26.2.2-beta
+- pkg:nuget/DevExpress.Scaffolding.EFCore.es@26.2.3

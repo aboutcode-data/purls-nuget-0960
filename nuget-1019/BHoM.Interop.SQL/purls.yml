@@ -1,4 +1,5 @@
 - pkg:nuget/BHoM.Interop.SQL@0.0.1
+- pkg:nuget/BHoM.Interop.SQL@10.0.0-beta.0
 - pkg:nuget/BHoM.Interop.SQL@6.0.0
 - pkg:nuget/BHoM.Interop.SQL@6.0.1
 - pkg:nuget/BHoM.Interop.SQL@6.1.0

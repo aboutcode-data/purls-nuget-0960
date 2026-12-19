@@ -1189,4 +1189,5 @@
 - pkg:nuget/HotChocolate.Types.Scalars.Upload@16.8.0-p.4
 - pkg:nuget/HotChocolate.Types.Scalars.Upload@16.8.0-p.8
 - pkg:nuget/HotChocolate.Types.Scalars.Upload@16.8.0-p.9
+- pkg:nuget/HotChocolate.Types.Scalars.Upload@16.8.3
 - pkg:nuget/HotChocolate.Types.Scalars.Upload@16.8.3-p.1

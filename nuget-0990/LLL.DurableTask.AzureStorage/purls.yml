@@ -35,3 +35,4 @@
 - pkg:nuget/LLL.DurableTask.AzureStorage@1.2.0
 - pkg:nuget/LLL.DurableTask.AzureStorage@1.3.0
 - pkg:nuget/LLL.DurableTask.AzureStorage@1.4.0
+- pkg:nuget/LLL.DurableTask.AzureStorage@1.7.0-alpha

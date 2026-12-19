@@ -282,6 +282,7 @@
 - pkg:nuget/MSFramework.AspNetCore@0.15.4-beta95
 - pkg:nuget/MSFramework.AspNetCore@0.15.4-beta96
 - pkg:nuget/MSFramework.AspNetCore@0.15.5-beta04
+- pkg:nuget/MSFramework.AspNetCore@0.15.5-beta06
 - pkg:nuget/MSFramework.AspNetCore@0.9.3
 - pkg:nuget/MSFramework.AspNetCore@0.9.4
 - pkg:nuget/MSFramework.AspNetCore@0.9.6

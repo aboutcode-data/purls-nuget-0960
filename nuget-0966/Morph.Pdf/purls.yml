@@ -7,3 +7,6 @@
 - pkg:nuget/Morph.Pdf@1.23.7
 - pkg:nuget/Morph.Pdf@1.23.8
 - pkg:nuget/Morph.Pdf@1.33.1
+- pkg:nuget/Morph.Pdf@1.42.0
+- pkg:nuget/Morph.Pdf@1.45.0
+- pkg:nuget/Morph.Pdf@1.47.0

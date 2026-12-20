@@ -48,3 +48,4 @@
 - pkg:nuget/EraTech.Grpc@2.2.45
 - pkg:nuget/EraTech.Grpc@2.2.6
 - pkg:nuget/EraTech.Grpc@2.4.2
+- pkg:nuget/EraTech.Grpc@2.4.3

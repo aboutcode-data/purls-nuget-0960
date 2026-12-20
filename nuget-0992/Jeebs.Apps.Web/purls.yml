@@ -1,3 +1,4 @@
+- pkg:nuget/Jeebs.Apps.Web@10.0.0-beta.10
 - pkg:nuget/Jeebs.Apps.Web@8.0.0
 - pkg:nuget/Jeebs.Apps.Web@8.0.0-beta.220320.2
 - pkg:nuget/Jeebs.Apps.Web@8.0.0-beta.220321.1

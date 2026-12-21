@@ -32,6 +32,7 @@
 - pkg:nuget/BootstrapBlazor@11.1.0
 - pkg:nuget/BootstrapBlazor@11.1.0-rc.3.3
 - pkg:nuget/BootstrapBlazor@11.1.1-beta08
+- pkg:nuget/BootstrapBlazor@11.1.1-beta09
 - pkg:nuget/BootstrapBlazor@3.1.0
 - pkg:nuget/BootstrapBlazor@3.1.0-beta01
 - pkg:nuget/BootstrapBlazor@3.1.0-beta02

@@ -116,6 +116,7 @@
 - pkg:nuget/Schemata.Entity.LinqToDB@10.0.0-preview.26520.65
 - pkg:nuget/Schemata.Entity.LinqToDB@10.0.0-preview.26521.23
 - pkg:nuget/Schemata.Entity.LinqToDB@10.0.0-preview.26615.95
+- pkg:nuget/Schemata.Entity.LinqToDB@11.0.0-preview.26621.62
 - pkg:nuget/Schemata.Entity.LinqToDB@9.0.0-preview.25128.31
 - pkg:nuget/Schemata.Entity.LinqToDB@9.0.0-preview.25128.36
 - pkg:nuget/Schemata.Entity.LinqToDB@9.0.0-preview.25153.54

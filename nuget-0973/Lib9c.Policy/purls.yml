@@ -40,6 +40,7 @@
 - pkg:nuget/Lib9c.Policy@1.0.0-dev.4b8f723033392e9f666683c0cea5fb1adad84052
 - pkg:nuget/Lib9c.Policy@1.0.0-dev.4c81db9d4a904c8dbfe56b607ce5115a49f430bf
 - pkg:nuget/Lib9c.Policy@1.0.0-dev.4d8a118d0c5de3d678867762f0cf73c9d604295a
+- pkg:nuget/Lib9c.Policy@1.0.0-dev.51e75971e91b6cfd713b0d454057445768acb1be
 - pkg:nuget/Lib9c.Policy@1.0.0-dev.521f9de4ba1b4aaa7b639d6f2c7010c86946e645
 - pkg:nuget/Lib9c.Policy@1.0.0-dev.5820ad43e6f9448d102a437f91c1069cdad0421d
 - pkg:nuget/Lib9c.Policy@1.0.0-dev.587a13508b06ad9ea93ac7c76be340f15a41365e

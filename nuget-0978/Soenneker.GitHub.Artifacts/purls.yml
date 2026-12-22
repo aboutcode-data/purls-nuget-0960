@@ -27,6 +27,8 @@
 - pkg:nuget/Soenneker.GitHub.Artifacts@11.0.1962
 - pkg:nuget/Soenneker.GitHub.Artifacts@11.0.1968
 - pkg:nuget/Soenneker.GitHub.Artifacts@11.0.1971
+- pkg:nuget/Soenneker.GitHub.Artifacts@11.0.1976
+- pkg:nuget/Soenneker.GitHub.Artifacts@11.0.1977
 - pkg:nuget/Soenneker.GitHub.Artifacts@3.0.1
 - pkg:nuget/Soenneker.GitHub.Artifacts@3.0.10
 - pkg:nuget/Soenneker.GitHub.Artifacts@3.0.100

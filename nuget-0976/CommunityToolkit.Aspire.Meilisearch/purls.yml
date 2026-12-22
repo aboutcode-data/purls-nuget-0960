@@ -21,6 +21,7 @@
 - pkg:nuget/CommunityToolkit.Aspire.Meilisearch@17.0.0-beta.1090
 - pkg:nuget/CommunityToolkit.Aspire.Meilisearch@17.0.1-beta.1140
 - pkg:nuget/CommunityToolkit.Aspire.Meilisearch@17.0.1-beta.1222
+- pkg:nuget/CommunityToolkit.Aspire.Meilisearch@17.0.1-beta.1224
 - pkg:nuget/CommunityToolkit.Aspire.Meilisearch@8.2.0-beta.32
 - pkg:nuget/CommunityToolkit.Aspire.Meilisearch@8.2.0-beta.33
 - pkg:nuget/CommunityToolkit.Aspire.Meilisearch@8.2.0-beta.34

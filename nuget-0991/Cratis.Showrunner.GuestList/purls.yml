@@ -8,3 +8,5 @@
 - pkg:nuget/Cratis.Showrunner.GuestList@3.6.0
 - pkg:nuget/Cratis.Showrunner.GuestList@4.3.0
 - pkg:nuget/Cratis.Showrunner.GuestList@4.7.0
+- pkg:nuget/Cratis.Showrunner.GuestList@5.1.1
+- pkg:nuget/Cratis.Showrunner.GuestList@5.5.0

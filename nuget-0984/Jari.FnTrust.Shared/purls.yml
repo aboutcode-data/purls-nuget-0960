@@ -829,3 +829,4 @@
 - pkg:nuget/Jari.FnTrust.Shared@2.7.96
 - pkg:nuget/Jari.FnTrust.Shared@2.7.98
 - pkg:nuget/Jari.FnTrust.Shared@2.8.3
+- pkg:nuget/Jari.FnTrust.Shared@2.8.7

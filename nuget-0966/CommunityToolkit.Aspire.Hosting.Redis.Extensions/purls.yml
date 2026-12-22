@@ -15,6 +15,7 @@
 - pkg:nuget/CommunityToolkit.Aspire.Hosting.Redis.Extensions@17.0.0-beta.1078
 - pkg:nuget/CommunityToolkit.Aspire.Hosting.Redis.Extensions@17.0.1-beta.1140
 - pkg:nuget/CommunityToolkit.Aspire.Hosting.Redis.Extensions@17.0.1-beta.1222
+- pkg:nuget/CommunityToolkit.Aspire.Hosting.Redis.Extensions@17.0.1-beta.1224
 - pkg:nuget/CommunityToolkit.Aspire.Hosting.Redis.Extensions@9.1.1-beta.187
 - pkg:nuget/CommunityToolkit.Aspire.Hosting.Redis.Extensions@9.1.1-beta.188
 - pkg:nuget/CommunityToolkit.Aspire.Hosting.Redis.Extensions@9.1.1-beta.189

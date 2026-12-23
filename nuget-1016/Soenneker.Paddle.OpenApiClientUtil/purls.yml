@@ -12,6 +12,7 @@
 - pkg:nuget/Soenneker.Paddle.OpenApiClientUtil@11.0.242
 - pkg:nuget/Soenneker.Paddle.OpenApiClientUtil@11.0.252
 - pkg:nuget/Soenneker.Paddle.OpenApiClientUtil@11.0.261
+- pkg:nuget/Soenneker.Paddle.OpenApiClientUtil@11.0.266
 - pkg:nuget/Soenneker.Paddle.OpenApiClientUtil@4.0.129
 - pkg:nuget/Soenneker.Paddle.OpenApiClientUtil@4.0.134
 - pkg:nuget/Soenneker.Paddle.OpenApiClientUtil@4.0.136

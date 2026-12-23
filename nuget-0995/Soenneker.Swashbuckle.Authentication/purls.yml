@@ -345,6 +345,7 @@
 - pkg:nuget/Soenneker.Swashbuckle.Authentication@11.0.3111
 - pkg:nuget/Soenneker.Swashbuckle.Authentication@11.0.3112
 - pkg:nuget/Soenneker.Swashbuckle.Authentication@11.0.3113
+- pkg:nuget/Soenneker.Swashbuckle.Authentication@11.0.3124
 - pkg:nuget/Soenneker.Swashbuckle.Authentication@2.0.1
 - pkg:nuget/Soenneker.Swashbuckle.Authentication@2.0.2
 - pkg:nuget/Soenneker.Swashbuckle.Authentication@2.0.333

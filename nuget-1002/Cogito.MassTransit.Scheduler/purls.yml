@@ -43,3 +43,4 @@
 - pkg:nuget/Cogito.MassTransit.Scheduler@2.3.7
 - pkg:nuget/Cogito.MassTransit.Scheduler@3.1.0
 - pkg:nuget/Cogito.MassTransit.Scheduler@3.1.1
+- pkg:nuget/Cogito.MassTransit.Scheduler@3.1.2

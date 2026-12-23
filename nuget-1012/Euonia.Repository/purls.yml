@@ -9,6 +9,7 @@
 - pkg:nuget/Euonia.Repository@2026.4.7
 - pkg:nuget/Euonia.Repository@2026.5.0
 - pkg:nuget/Euonia.Repository@2026.6.0
+- pkg:nuget/Euonia.Repository@2026.6.2
 - pkg:nuget/Euonia.Repository@6.0.500
 - pkg:nuget/Euonia.Repository@6.0.510
 - pkg:nuget/Euonia.Repository@6.0.550

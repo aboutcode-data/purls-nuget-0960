@@ -1,0 +1,6 @@
+- pkg:nuget/DotnetEfCoreMcp.Server.EfCore11@0.1.139-preview
+- pkg:nuget/DotnetEfCoreMcp.Server.EfCore11@1.0.12-preview
+- pkg:nuget/DotnetEfCoreMcp.Server.EfCore11@1.0.16-preview
+- pkg:nuget/DotnetEfCoreMcp.Server.EfCore11@1.0.18
+- pkg:nuget/DotnetEfCoreMcp.Server.EfCore11@1.0.20
+- pkg:nuget/DotnetEfCoreMcp.Server.EfCore11@1.0.6-preview

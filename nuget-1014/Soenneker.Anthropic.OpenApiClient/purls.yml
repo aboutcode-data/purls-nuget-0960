@@ -11,5 +11,6 @@
 - pkg:nuget/Soenneker.Anthropic.OpenApiClient@11.0.5
 - pkg:nuget/Soenneker.Anthropic.OpenApiClient@11.0.50
 - pkg:nuget/Soenneker.Anthropic.OpenApiClient@11.0.51
+- pkg:nuget/Soenneker.Anthropic.OpenApiClient@11.0.55
 - pkg:nuget/Soenneker.Anthropic.OpenApiClient@11.0.6
 - pkg:nuget/Soenneker.Anthropic.OpenApiClient@11.0.9

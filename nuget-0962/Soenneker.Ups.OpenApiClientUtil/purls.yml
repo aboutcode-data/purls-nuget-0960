@@ -8,6 +8,11 @@
 - pkg:nuget/Soenneker.Ups.OpenApiClientUtil@11.0.317
 - pkg:nuget/Soenneker.Ups.OpenApiClientUtil@11.0.329
 - pkg:nuget/Soenneker.Ups.OpenApiClientUtil@11.0.330
+- pkg:nuget/Soenneker.Ups.OpenApiClientUtil@11.0.337
+- pkg:nuget/Soenneker.Ups.OpenApiClientUtil@11.0.338
+- pkg:nuget/Soenneker.Ups.OpenApiClientUtil@11.0.340
+- pkg:nuget/Soenneker.Ups.OpenApiClientUtil@11.0.341
+- pkg:nuget/Soenneker.Ups.OpenApiClientUtil@11.0.343
 - pkg:nuget/Soenneker.Ups.OpenApiClientUtil@4.0.10
 - pkg:nuget/Soenneker.Ups.OpenApiClientUtil@4.0.101
 - pkg:nuget/Soenneker.Ups.OpenApiClientUtil@4.0.108

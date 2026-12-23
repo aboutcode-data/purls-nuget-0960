@@ -26,4 +26,5 @@
 - pkg:nuget/EdgePDF.Viewer.AspNet.Edit.Graph.Rectangle@12.3.5.7
 - pkg:nuget/EdgePDF.Viewer.AspNet.Edit.Graph.Rectangle@12.3.5.74
 - pkg:nuget/EdgePDF.Viewer.AspNet.Edit.Graph.Rectangle@12.3.5.8
+- pkg:nuget/EdgePDF.Viewer.AspNet.Edit.Graph.Rectangle@12.3.5.80
 - pkg:nuget/EdgePDF.Viewer.AspNet.Edit.Graph.Rectangle@12.3.5.9

@@ -6,4 +6,5 @@
 - pkg:nuget/Fuaran.Core.Query@0.40.1
 - pkg:nuget/Fuaran.Core.Query@0.42.0
 - pkg:nuget/Fuaran.Core.Query@0.45.0
+- pkg:nuget/Fuaran.Core.Query@0.49.2
 - pkg:nuget/Fuaran.Core.Query@0.6.0

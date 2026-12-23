@@ -27,4 +27,8 @@
 - pkg:nuget/RawCef.Binaries.Macosarm64.Debug@1000.0.0-cef.158.0.6.ci.45857688733
 - pkg:nuget/RawCef.Binaries.Macosarm64.Debug@1000.0.0-cef.158.0.6.ci.47047899479
 - pkg:nuget/RawCef.Binaries.Macosarm64.Debug@1000.0.0-cef.158.0.7.ci.47352326137
+- pkg:nuget/RawCef.Binaries.Macosarm64.Debug@1000.0.0-cef.158.0.7.ci.48391499522
+- pkg:nuget/RawCef.Binaries.Macosarm64.Debug@1000.0.0-cef.158.0.7.ci.48892474933
+- pkg:nuget/RawCef.Binaries.Macosarm64.Debug@1000.0.0-cef.158.0.7.ci.49028745818
+- pkg:nuget/RawCef.Binaries.Macosarm64.Debug@1000.0.0-cef.158.0.7.ci.49428842848
 - pkg:nuget/RawCef.Binaries.Macosarm64.Debug@151.3.14

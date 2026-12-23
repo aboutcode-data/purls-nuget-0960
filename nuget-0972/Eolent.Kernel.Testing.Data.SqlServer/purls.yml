@@ -1,2 +1,5 @@
 - pkg:nuget/Eolent.Kernel.Testing.Data.SqlServer@0.2.0-alpha.1
 - pkg:nuget/Eolent.Kernel.Testing.Data.SqlServer@0.2.0-alpha.4
+- pkg:nuget/Eolent.Kernel.Testing.Data.SqlServer@0.2.0-alpha.6
+- pkg:nuget/Eolent.Kernel.Testing.Data.SqlServer@0.2.0-alpha.7
+- pkg:nuget/Eolent.Kernel.Testing.Data.SqlServer@0.2.0-alpha.9

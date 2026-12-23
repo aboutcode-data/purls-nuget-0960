@@ -4,3 +4,4 @@
 - pkg:nuget/ModelingEvolution.Automation.ProgramRuntime@1.27.0
 - pkg:nuget/ModelingEvolution.Automation.ProgramRuntime@1.31.0
 - pkg:nuget/ModelingEvolution.Automation.ProgramRuntime@1.33.0
+- pkg:nuget/ModelingEvolution.Automation.ProgramRuntime@1.35.1

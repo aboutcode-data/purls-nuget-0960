@@ -14,6 +14,7 @@
 - pkg:nuget/Soenneker.Bandwidth.HttpClients@11.0.213
 - pkg:nuget/Soenneker.Bandwidth.HttpClients@11.0.218
 - pkg:nuget/Soenneker.Bandwidth.HttpClients@11.0.223
+- pkg:nuget/Soenneker.Bandwidth.HttpClients@11.0.237
 - pkg:nuget/Soenneker.Bandwidth.HttpClients@4.0.10
 - pkg:nuget/Soenneker.Bandwidth.HttpClients@4.0.106
 - pkg:nuget/Soenneker.Bandwidth.HttpClients@4.0.114

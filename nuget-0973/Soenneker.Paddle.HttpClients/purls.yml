@@ -13,6 +13,10 @@
 - pkg:nuget/Soenneker.Paddle.HttpClients@11.0.217
 - pkg:nuget/Soenneker.Paddle.HttpClients@11.0.219
 - pkg:nuget/Soenneker.Paddle.HttpClients@11.0.226
+- pkg:nuget/Soenneker.Paddle.HttpClients@11.0.231
+- pkg:nuget/Soenneker.Paddle.HttpClients@11.0.233
+- pkg:nuget/Soenneker.Paddle.HttpClients@11.0.235
+- pkg:nuget/Soenneker.Paddle.HttpClients@11.0.237
 - pkg:nuget/Soenneker.Paddle.HttpClients@4.0.101
 - pkg:nuget/Soenneker.Paddle.HttpClients@4.0.127
 - pkg:nuget/Soenneker.Paddle.HttpClients@4.0.151

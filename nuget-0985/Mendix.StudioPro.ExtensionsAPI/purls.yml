@@ -43,3 +43,4 @@
 - pkg:nuget/Mendix.StudioPro.ExtensionsAPI@11.0.0%2B70205
 - pkg:nuget/Mendix.StudioPro.ExtensionsAPI@11.1.0-build.75979
 - pkg:nuget/Mendix.StudioPro.ExtensionsAPI@11.2.0-build.77998
+- pkg:nuget/Mendix.StudioPro.ExtensionsAPI@11.6.14

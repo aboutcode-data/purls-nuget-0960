@@ -9,6 +9,7 @@
 - pkg:nuget/Vintasoft.Imaging.Ocr@10.2.2.1
 - pkg:nuget/Vintasoft.Imaging.Ocr@10.2.4.1
 - pkg:nuget/Vintasoft.Imaging.Ocr@10.2.5.1
+- pkg:nuget/Vintasoft.Imaging.Ocr@10.3.0.1
 - pkg:nuget/Vintasoft.Imaging.Ocr@3.4.11.1
 - pkg:nuget/Vintasoft.Imaging.Ocr@3.4.12.1
 - pkg:nuget/Vintasoft.Imaging.Ocr@3.4.13.1

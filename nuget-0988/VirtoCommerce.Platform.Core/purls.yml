@@ -214,6 +214,7 @@
 - pkg:nuget/VirtoCommerce.Platform.Core@3.1007.24
 - pkg:nuget/VirtoCommerce.Platform.Core@3.1007.30
 - pkg:nuget/VirtoCommerce.Platform.Core@3.1007.36
+- pkg:nuget/VirtoCommerce.Platform.Core@3.1007.37
 - pkg:nuget/VirtoCommerce.Platform.Core@3.1007.5
 - pkg:nuget/VirtoCommerce.Platform.Core@3.1007.6
 - pkg:nuget/VirtoCommerce.Platform.Core@3.101.0-alpha.12190
@@ -235,6 +236,7 @@
 - pkg:nuget/VirtoCommerce.Platform.Core@3.1033.0
 - pkg:nuget/VirtoCommerce.Platform.Core@3.1034.0
 - pkg:nuget/VirtoCommerce.Platform.Core@3.1039.22
+- pkg:nuget/VirtoCommerce.Platform.Core@3.1039.28
 - pkg:nuget/VirtoCommerce.Platform.Core@3.1039.4
 - pkg:nuget/VirtoCommerce.Platform.Core@3.1039.7
 - pkg:nuget/VirtoCommerce.Platform.Core@3.1039.9
@@ -255,6 +257,7 @@
 - pkg:nuget/VirtoCommerce.Platform.Core@3.1075.0-alpha.13426-vcst-5748
 - pkg:nuget/VirtoCommerce.Platform.Core@3.1076.11
 - pkg:nuget/VirtoCommerce.Platform.Core@3.1076.18
+- pkg:nuget/VirtoCommerce.Platform.Core@3.1076.34
 - pkg:nuget/VirtoCommerce.Platform.Core@3.1076.7
 - pkg:nuget/VirtoCommerce.Platform.Core@3.1083.0
 - pkg:nuget/VirtoCommerce.Platform.Core@3.1085.0
@@ -270,6 +273,7 @@
 - pkg:nuget/VirtoCommerce.Platform.Core@3.1109.0
 - pkg:nuget/VirtoCommerce.Platform.Core@3.1113.0
 - pkg:nuget/VirtoCommerce.Platform.Core@3.1116.0
+- pkg:nuget/VirtoCommerce.Platform.Core@3.1122.0
 - pkg:nuget/VirtoCommerce.Platform.Core@3.12.0
 - pkg:nuget/VirtoCommerce.Platform.Core@3.12.0-alpha.11485
 - pkg:nuget/VirtoCommerce.Platform.Core@3.12.0-alpha.11487

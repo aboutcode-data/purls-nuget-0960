@@ -125,3 +125,4 @@
 - pkg:nuget/Waher.Persistence.FilesLW@1.9.3
 - pkg:nuget/Waher.Persistence.FilesLW@1.9.4
 - pkg:nuget/Waher.Persistence.FilesLW@2.1.1
+- pkg:nuget/Waher.Persistence.FilesLW@3.0.2

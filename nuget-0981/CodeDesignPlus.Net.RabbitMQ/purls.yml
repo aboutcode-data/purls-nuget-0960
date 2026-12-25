@@ -202,3 +202,4 @@
 - pkg:nuget/CodeDesignPlus.Net.RabbitMQ@10.0.0-beta.86
 - pkg:nuget/CodeDesignPlus.Net.RabbitMQ@11.0.0-beta.14463
 - pkg:nuget/CodeDesignPlus.Net.RabbitMQ@11.0.0-beta.14474
+- pkg:nuget/CodeDesignPlus.Net.RabbitMQ@11.0.0-beta.14589

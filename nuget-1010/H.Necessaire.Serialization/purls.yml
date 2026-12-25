@@ -236,3 +236,4 @@
 - pkg:nuget/H.Necessaire.Serialization@3.7.7
 - pkg:nuget/H.Necessaire.Serialization@3.8.0
 - pkg:nuget/H.Necessaire.Serialization@4.1.2
+- pkg:nuget/H.Necessaire.Serialization@4.1.5

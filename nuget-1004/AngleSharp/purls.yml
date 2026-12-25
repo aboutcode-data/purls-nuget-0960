@@ -252,6 +252,7 @@
 - pkg:nuget/AngleSharp@1.11.2
 - pkg:nuget/AngleSharp@1.11.2-beta.1040
 - pkg:nuget/AngleSharp@1.11.2-beta.1047
+- pkg:nuget/AngleSharp@1.11.4-beta.1122
 - pkg:nuget/AngleSharp@1.2.0
 - pkg:nuget/AngleSharp@1.2.0-beta.408
 - pkg:nuget/AngleSharp@1.2.0-beta.410

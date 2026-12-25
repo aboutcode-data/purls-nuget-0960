@@ -108,3 +108,7 @@
 - pkg:nuget/Devart.Data.PostgreSql.EFCore@9.3.268.7
 - pkg:nuget/Devart.Data.PostgreSql.EFCore@9.3.268.8
 - pkg:nuget/Devart.Data.PostgreSql.EFCore@9.3.268.9
+- pkg:nuget/Devart.Data.PostgreSql.EFCore@9.4.277.10
+- pkg:nuget/Devart.Data.PostgreSql.EFCore@9.4.277.7
+- pkg:nuget/Devart.Data.PostgreSql.EFCore@9.4.277.8
+- pkg:nuget/Devart.Data.PostgreSql.EFCore@9.4.277.9

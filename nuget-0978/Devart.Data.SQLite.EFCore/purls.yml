@@ -109,3 +109,6 @@
 - pkg:nuget/Devart.Data.SQLite.EFCore@7.3.268.7
 - pkg:nuget/Devart.Data.SQLite.EFCore@7.3.268.8
 - pkg:nuget/Devart.Data.SQLite.EFCore@7.3.268.9
+- pkg:nuget/Devart.Data.SQLite.EFCore@7.4.277
+- pkg:nuget/Devart.Data.SQLite.EFCore@7.4.277.7
+- pkg:nuget/Devart.Data.SQLite.EFCore@7.4.277.8

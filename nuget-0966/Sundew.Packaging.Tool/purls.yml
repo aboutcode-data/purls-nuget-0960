@@ -1,7 +1,10 @@
 - pkg:nuget/Sundew.Packaging.Tool@10.10.0.17%2B062e70281f
 - pkg:nuget/Sundew.Packaging.Tool@10.10.0.18-u20261121-224050-ci%2B2e4902c1ae
+- pkg:nuget/Sundew.Packaging.Tool@10.10.0.20%2B87b6063d2a
+- pkg:nuget/Sundew.Packaging.Tool@10.10.0.20-u20261225-160234-ci%2B87b6063d2a
 - pkg:nuget/Sundew.Packaging.Tool@11.10.0.17%2B062e70281f
 - pkg:nuget/Sundew.Packaging.Tool@11.10.0.18-u20261121-224050-ci%2B2e4902c1ae
+- pkg:nuget/Sundew.Packaging.Tool@11.10.0.20%2B87b6063d2a
 - pkg:nuget/Sundew.Packaging.Tool@2.0.0
 - pkg:nuget/Sundew.Packaging.Tool@2.0.0-pre-u20210303-225534
 - pkg:nuget/Sundew.Packaging.Tool@2.0.0-pre-u20210303-230514
@@ -249,6 +252,8 @@
 - pkg:nuget/Sundew.Packaging.Tool@8.10.0.17%2B062e70281f
 - pkg:nuget/Sundew.Packaging.Tool@8.10.0.18-u20261121-224050-ci%2B2e4902c1ae
 - pkg:nuget/Sundew.Packaging.Tool@8.10.0.2%2B643877f556
+- pkg:nuget/Sundew.Packaging.Tool@8.10.0.20%2B87b6063d2a
+- pkg:nuget/Sundew.Packaging.Tool@8.10.0.20-u20261225-160234-ci%2B87b6063d2a
 - pkg:nuget/Sundew.Packaging.Tool@8.10.0.3%2Bfdbaa4ae2d
 - pkg:nuget/Sundew.Packaging.Tool@8.10.0.4%2B05adecff30
 - pkg:nuget/Sundew.Packaging.Tool@8.10.0.4-u20231214-232925-ci%2Ba825f36be4
@@ -291,4 +296,6 @@
 - pkg:nuget/Sundew.Packaging.Tool@9.10.0.10-u20250427-204945-ci%2B0c15b0f811
 - pkg:nuget/Sundew.Packaging.Tool@9.10.0.17%2B062e70281f
 - pkg:nuget/Sundew.Packaging.Tool@9.10.0.18-u20261121-224050-ci%2B2e4902c1ae
+- pkg:nuget/Sundew.Packaging.Tool@9.10.0.20%2B87b6063d2a
+- pkg:nuget/Sundew.Packaging.Tool@9.10.0.20-u20261225-160234-ci%2B87b6063d2a
 - pkg:nuget/Sundew.Packaging.Tool@9.10.0.9%2Bce8376dd1c

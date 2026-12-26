@@ -1,3 +1,5 @@
 - pkg:nuget/eQuantic.Core.Data.Cassandra@1.0.0-beta1
 - pkg:nuget/eQuantic.Core.Data.Cassandra@6.2.0
 - pkg:nuget/eQuantic.Core.Data.Cassandra@7.3.0
+- pkg:nuget/eQuantic.Core.Data.Cassandra@7.8.0
+- pkg:nuget/eQuantic.Core.Data.Cassandra@7.8.1

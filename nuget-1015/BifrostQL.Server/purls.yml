@@ -1,4 +1,5 @@
 - pkg:nuget/BifrostQL.Server@0.3.59
+- pkg:nuget/BifrostQL.Server@0.4.1142
 - pkg:nuget/BifrostQL.Server@0.4.367
 - pkg:nuget/BifrostQL.Server@0.4.368
 - pkg:nuget/BifrostQL.Server@0.4.369

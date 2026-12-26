@@ -9,6 +9,7 @@
 - pkg:nuget/StockSharp.Charting.Interfaces@5.0.113
 - pkg:nuget/StockSharp.Charting.Interfaces@5.0.115
 - pkg:nuget/StockSharp.Charting.Interfaces@5.0.116
+- pkg:nuget/StockSharp.Charting.Interfaces@5.0.118
 - pkg:nuget/StockSharp.Charting.Interfaces@5.0.12
 - pkg:nuget/StockSharp.Charting.Interfaces@5.0.13
 - pkg:nuget/StockSharp.Charting.Interfaces@5.0.14

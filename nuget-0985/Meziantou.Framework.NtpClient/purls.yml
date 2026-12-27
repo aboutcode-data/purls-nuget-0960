@@ -1,1 +1,2 @@
 - pkg:nuget/Meziantou.Framework.NtpClient@2.0.0
+- pkg:nuget/Meziantou.Framework.NtpClient@3.0.7

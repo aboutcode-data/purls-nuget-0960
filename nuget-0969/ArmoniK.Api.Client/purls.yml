@@ -2601,6 +2601,7 @@
 - pkg:nuget/ArmoniK.Api.Client@3.30.1-renovateallminorpatch.14.9b768ff4
 - pkg:nuget/ArmoniK.Api.Client@3.30.1-renovateangularnpm.1.e5ce897f
 - pkg:nuget/ArmoniK.Api.Client@3.30.1-renovateangularnpm.12.15713e96
+- pkg:nuget/ArmoniK.Api.Client@3.30.1-renovatedebian13x.17.8d3a627e
 - pkg:nuget/ArmoniK.Api.Client@3.30.1-renovategithubactions.1.57dc2134
 - pkg:nuget/ArmoniK.Api.Client@3.30.1-renovategithubactions.1.65cad9a0
 - pkg:nuget/ArmoniK.Api.Client@3.30.1-renovategithubactions.12.2f822f09

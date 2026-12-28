@@ -1,4 +1,7 @@
 - pkg:nuget/BitMiracle.Docotic.Pdf.Logging@10.0.20842-dev
+- pkg:nuget/BitMiracle.Docotic.Pdf.Logging@10.0.20877-dev
+- pkg:nuget/BitMiracle.Docotic.Pdf.Logging@10.0.20889
+- pkg:nuget/BitMiracle.Docotic.Pdf.Logging@10.1.20904-dev
 - pkg:nuget/BitMiracle.Docotic.Pdf.Logging@9.2.16608-dev
 - pkg:nuget/BitMiracle.Docotic.Pdf.Logging@9.2.16744-dev
 - pkg:nuget/BitMiracle.Docotic.Pdf.Logging@9.2.16769-dev

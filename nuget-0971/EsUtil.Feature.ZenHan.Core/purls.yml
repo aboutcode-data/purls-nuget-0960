@@ -1,3 +1,9 @@
+- pkg:nuget/EsUtil.Feature.ZenHan.Core@0.11.0
+- pkg:nuget/EsUtil.Feature.ZenHan.Core@0.12.0
+- pkg:nuget/EsUtil.Feature.ZenHan.Core@0.13.1
+- pkg:nuget/EsUtil.Feature.ZenHan.Core@0.13.3
+- pkg:nuget/EsUtil.Feature.ZenHan.Core@0.16.0
+- pkg:nuget/EsUtil.Feature.ZenHan.Core@0.16.3
 - pkg:nuget/EsUtil.Feature.ZenHan.Core@0.5.1
 - pkg:nuget/EsUtil.Feature.ZenHan.Core@0.6.2
 - pkg:nuget/EsUtil.Feature.ZenHan.Core@0.6.5

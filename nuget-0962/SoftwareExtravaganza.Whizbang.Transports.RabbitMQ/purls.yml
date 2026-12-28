@@ -153,6 +153,7 @@
 - pkg:nuget/SoftwareExtravaganza.Whizbang.Transports.RabbitMQ@0.4522.0-alpha.356
 - pkg:nuget/SoftwareExtravaganza.Whizbang.Transports.RabbitMQ@0.4522.0-alpha.368
 - pkg:nuget/SoftwareExtravaganza.Whizbang.Transports.RabbitMQ@0.4522.0-alpha.3964
+- pkg:nuget/SoftwareExtravaganza.Whizbang.Transports.RabbitMQ@0.4522.0-alpha.4105
 - pkg:nuget/SoftwareExtravaganza.Whizbang.Transports.RabbitMQ@0.4522.0-alpha.565
 - pkg:nuget/SoftwareExtravaganza.Whizbang.Transports.RabbitMQ@0.4522.0-alpha.635
 - pkg:nuget/SoftwareExtravaganza.Whizbang.Transports.RabbitMQ@0.4522.0-alpha.859

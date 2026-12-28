@@ -52,3 +52,7 @@
 - pkg:nuget/Eventuous.Diagnostics@0.9.0
 - pkg:nuget/Eventuous.Diagnostics@0.9.1
 - pkg:nuget/Eventuous.Diagnostics@1.0.0-alpha.0.11
+- pkg:nuget/Eventuous.Diagnostics@1.0.0-alpha.0.12
+- pkg:nuget/Eventuous.Diagnostics@1.0.0-alpha.0.17
+- pkg:nuget/Eventuous.Diagnostics@1.0.0-alpha.0.19
+- pkg:nuget/Eventuous.Diagnostics@1.0.0-alpha.0.22

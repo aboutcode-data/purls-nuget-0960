@@ -48,6 +48,7 @@
 - pkg:nuget/Soenneker.Librarian.Browser@11.0.392
 - pkg:nuget/Soenneker.Librarian.Browser@11.0.401
 - pkg:nuget/Soenneker.Librarian.Browser@11.0.405
+- pkg:nuget/Soenneker.Librarian.Browser@11.0.441
 - pkg:nuget/Soenneker.Librarian.Browser@4.0.100
 - pkg:nuget/Soenneker.Librarian.Browser@4.0.108
 - pkg:nuget/Soenneker.Librarian.Browser@4.0.68

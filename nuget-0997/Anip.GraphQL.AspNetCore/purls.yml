@@ -4,4 +4,5 @@
 - pkg:nuget/Anip.GraphQL.AspNetCore@0.12.0
 - pkg:nuget/Anip.GraphQL.AspNetCore@0.14.0
 - pkg:nuget/Anip.GraphQL.AspNetCore@0.15.0
+- pkg:nuget/Anip.GraphQL.AspNetCore@0.24.17
 - pkg:nuget/Anip.GraphQL.AspNetCore@0.24.6

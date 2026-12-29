@@ -1,4 +1,5 @@
 - pkg:nuget/Eternet.AspNetCore.ServiceFabric@10.1.1
+- pkg:nuget/Eternet.AspNetCore.ServiceFabric@10.22.2
 - pkg:nuget/Eternet.AspNetCore.ServiceFabric@10.3.9
 - pkg:nuget/Eternet.AspNetCore.ServiceFabric@10.8.1
 - pkg:nuget/Eternet.AspNetCore.ServiceFabric@10.8.4

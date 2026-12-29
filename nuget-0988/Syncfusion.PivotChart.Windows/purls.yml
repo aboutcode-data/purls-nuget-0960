@@ -358,3 +358,4 @@
 - pkg:nuget/Syncfusion.PivotChart.Windows@35.2.12
 - pkg:nuget/Syncfusion.PivotChart.Windows@35.2.15
 - pkg:nuget/Syncfusion.PivotChart.Windows@36.1.30
+- pkg:nuget/Syncfusion.PivotChart.Windows@36.1.32

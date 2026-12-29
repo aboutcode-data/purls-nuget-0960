@@ -62,6 +62,8 @@
 - pkg:nuget/Kronikol.StepTracking@5.34.1
 - pkg:nuget/Kronikol.StepTracking@5.35.2
 - pkg:nuget/Kronikol.StepTracking@5.36.5
+- pkg:nuget/Kronikol.StepTracking@5.38.2
 - pkg:nuget/Kronikol.StepTracking@5.4.2
+- pkg:nuget/Kronikol.StepTracking@5.41.0
 - pkg:nuget/Kronikol.StepTracking@5.6.0
 - pkg:nuget/Kronikol.StepTracking@5.7.3

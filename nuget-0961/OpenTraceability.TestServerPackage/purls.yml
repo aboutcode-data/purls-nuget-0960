@@ -113,3 +113,5 @@
 - pkg:nuget/OpenTraceability.TestServerPackage@2.0.0-beta.105
 - pkg:nuget/OpenTraceability.TestServerPackage@2.0.0-beta.115
 - pkg:nuget/OpenTraceability.TestServerPackage@2.0.0-beta.124
+- pkg:nuget/OpenTraceability.TestServerPackage@2.0.0-beta.127
+- pkg:nuget/OpenTraceability.TestServerPackage@2.0.0-beta.128

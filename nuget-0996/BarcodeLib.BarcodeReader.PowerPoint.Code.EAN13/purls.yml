@@ -33,4 +33,6 @@
 - pkg:nuget/BarcodeLib.BarcodeReader.PowerPoint.Code.EAN13@7.0.0.72
 - pkg:nuget/BarcodeLib.BarcodeReader.PowerPoint.Code.EAN13@7.0.0.73
 - pkg:nuget/BarcodeLib.BarcodeReader.PowerPoint.Code.EAN13@7.0.0.8
+- pkg:nuget/BarcodeLib.BarcodeReader.PowerPoint.Code.EAN13@7.0.0.85
+- pkg:nuget/BarcodeLib.BarcodeReader.PowerPoint.Code.EAN13@7.0.0.86
 - pkg:nuget/BarcodeLib.BarcodeReader.PowerPoint.Code.EAN13@7.0.0.9

@@ -45,3 +45,4 @@
 - pkg:nuget/Apos.Gui@2.0.2
 - pkg:nuget/Apos.Gui@2.0.3
 - pkg:nuget/Apos.Gui@2.1.0
+- pkg:nuget/Apos.Gui@3.3.0-alpha

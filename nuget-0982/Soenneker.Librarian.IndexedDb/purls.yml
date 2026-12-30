@@ -51,6 +51,7 @@
 - pkg:nuget/Soenneker.Librarian.IndexedDb@11.0.401
 - pkg:nuget/Soenneker.Librarian.IndexedDb@11.0.405
 - pkg:nuget/Soenneker.Librarian.IndexedDb@11.0.441
+- pkg:nuget/Soenneker.Librarian.IndexedDb@11.0.455
 - pkg:nuget/Soenneker.Librarian.IndexedDb@4.0.100
 - pkg:nuget/Soenneker.Librarian.IndexedDb@4.0.108
 - pkg:nuget/Soenneker.Librarian.IndexedDb@4.0.68

@@ -54,6 +54,7 @@
 - pkg:nuget/Soenneker.Librarian.Turbopuffer@11.0.432
 - pkg:nuget/Soenneker.Librarian.Turbopuffer@11.0.438
 - pkg:nuget/Soenneker.Librarian.Turbopuffer@11.0.441
+- pkg:nuget/Soenneker.Librarian.Turbopuffer@11.0.455
 - pkg:nuget/Soenneker.Librarian.Turbopuffer@4.0.100
 - pkg:nuget/Soenneker.Librarian.Turbopuffer@4.0.108
 - pkg:nuget/Soenneker.Librarian.Turbopuffer@4.0.97

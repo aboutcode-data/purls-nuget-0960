@@ -54,6 +54,7 @@
 - pkg:nuget/Soenneker.Librarian.Core@11.0.432
 - pkg:nuget/Soenneker.Librarian.Core@11.0.433
 - pkg:nuget/Soenneker.Librarian.Core@11.0.441
+- pkg:nuget/Soenneker.Librarian.Core@11.0.455
 - pkg:nuget/Soenneker.Librarian.Core@4.0.100
 - pkg:nuget/Soenneker.Librarian.Core@4.0.108
 - pkg:nuget/Soenneker.Librarian.Core@4.0.2

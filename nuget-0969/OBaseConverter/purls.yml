@@ -54,6 +54,9 @@
 - pkg:nuget/OBaseConverter@27.0.13
 - pkg:nuget/OBaseConverter@27.0.22
 - pkg:nuget/OBaseConverter@27.0.3
+- pkg:nuget/OBaseConverter@27.0.33
+- pkg:nuget/OBaseConverter@27.0.35
+- pkg:nuget/OBaseConverter@27.0.37
 - pkg:nuget/OBaseConverter@27.0.5
 - pkg:nuget/OBaseConverter@3.0.0
 - pkg:nuget/OBaseConverter@4.0.0

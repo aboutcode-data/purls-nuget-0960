@@ -52,6 +52,7 @@
 - pkg:nuget/Webority.Ui.Razor@0.259.0
 - pkg:nuget/Webority.Ui.Razor@0.26.0
 - pkg:nuget/Webority.Ui.Razor@0.261.2
+- pkg:nuget/Webority.Ui.Razor@0.261.3
 - pkg:nuget/Webority.Ui.Razor@0.28.0
 - pkg:nuget/Webority.Ui.Razor@0.32.0
 - pkg:nuget/Webority.Ui.Razor@0.35.1

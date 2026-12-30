@@ -249,3 +249,4 @@
 - pkg:nuget/DubUrl.Extensions@0.9.8
 - pkg:nuget/DubUrl.Extensions@0.9.9
 - pkg:nuget/DubUrl.Extensions@0.90.0
+- pkg:nuget/DubUrl.Extensions@0.95.0

@@ -6,3 +6,4 @@
 - pkg:nuget/MessagingApi@3.0.0
 - pkg:nuget/MessagingApi@4.0.0
 - pkg:nuget/MessagingApi@5.0.0
+- pkg:nuget/MessagingApi@7.1.1

@@ -6,3 +6,4 @@
 - pkg:nuget/EasyExtensions.Analyzers@3.0.90
 - pkg:nuget/EasyExtensions.Analyzers@3.0.91
 - pkg:nuget/EasyExtensions.Analyzers@3.0.94
+- pkg:nuget/EasyExtensions.Analyzers@4.0.3

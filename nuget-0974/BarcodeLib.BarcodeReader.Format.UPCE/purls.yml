@@ -28,4 +28,5 @@
 - pkg:nuget/BarcodeLib.BarcodeReader.Format.UPCE@7.0.0.7
 - pkg:nuget/BarcodeLib.BarcodeReader.Format.UPCE@7.0.0.73
 - pkg:nuget/BarcodeLib.BarcodeReader.Format.UPCE@7.0.0.8
+- pkg:nuget/BarcodeLib.BarcodeReader.Format.UPCE@7.0.0.86
 - pkg:nuget/BarcodeLib.BarcodeReader.Format.UPCE@7.0.0.9

@@ -149,6 +149,7 @@
 - pkg:nuget/Krosoft.Extensions.Data.EntityFramework@2026.11.11.12878
 - pkg:nuget/Krosoft.Extensions.Data.EntityFramework@2026.11.11.12966
 - pkg:nuget/Krosoft.Extensions.Data.EntityFramework@2026.12.17.15220
+- pkg:nuget/Krosoft.Extensions.Data.EntityFramework@2026.12.29.15563
 - pkg:nuget/Krosoft.Extensions.Data.EntityFramework@2026.2.3.5276
 - pkg:nuget/Krosoft.Extensions.Data.EntityFramework@2026.2.3.5277
 - pkg:nuget/Krosoft.Extensions.Data.EntityFramework@2026.2.3.5279

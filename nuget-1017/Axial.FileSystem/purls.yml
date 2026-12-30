@@ -1,3 +1,4 @@
 - pkg:nuget/Axial.FileSystem@0.11.3
+- pkg:nuget/Axial.FileSystem@0.21.0
 - pkg:nuget/Axial.FileSystem@0.7.0
 - pkg:nuget/Axial.FileSystem@0.9.3

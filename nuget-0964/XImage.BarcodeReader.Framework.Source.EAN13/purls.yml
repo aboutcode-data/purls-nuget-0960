@@ -26,4 +26,5 @@
 - pkg:nuget/XImage.BarcodeReader.Framework.Source.EAN13@12.3.5.74
 - pkg:nuget/XImage.BarcodeReader.Framework.Source.EAN13@12.3.5.79
 - pkg:nuget/XImage.BarcodeReader.Framework.Source.EAN13@12.3.5.8
+- pkg:nuget/XImage.BarcodeReader.Framework.Source.EAN13@12.3.5.81
 - pkg:nuget/XImage.BarcodeReader.Framework.Source.EAN13@12.3.5.9

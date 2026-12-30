@@ -10,5 +10,6 @@
 - pkg:nuget/CVAT@1.0.2-dev.22
 - pkg:nuget/CVAT@1.0.2-dev.35
 - pkg:nuget/CVAT@1.0.2-dev.44
+- pkg:nuget/CVAT@1.0.2-dev.50
 - pkg:nuget/CVAT@1.0.2-dev.7
 - pkg:nuget/CVAT@1.0.2-dev.9

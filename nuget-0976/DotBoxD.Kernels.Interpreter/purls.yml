@@ -17,6 +17,8 @@
 - pkg:nuget/DotBoxD.Kernels.Interpreter@0.1.0-ci.4134
 - pkg:nuget/DotBoxD.Kernels.Interpreter@0.1.0-ci.4223
 - pkg:nuget/DotBoxD.Kernels.Interpreter@0.1.0-ci.6077
+- pkg:nuget/DotBoxD.Kernels.Interpreter@0.1.0-ci.6856
+- pkg:nuget/DotBoxD.Kernels.Interpreter@0.1.0-ci.6871
 - pkg:nuget/DotBoxD.Kernels.Interpreter@0.1.0-ci.696
 - pkg:nuget/DotBoxD.Kernels.Interpreter@0.1.0-ci.699
 - pkg:nuget/DotBoxD.Kernels.Interpreter@0.1.0-ci.703

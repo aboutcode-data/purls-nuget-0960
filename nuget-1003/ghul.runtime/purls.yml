@@ -87,5 +87,10 @@
 - pkg:nuget/ghul.runtime@63.2.3
 - pkg:nuget/ghul.runtime@63.4.0
 - pkg:nuget/ghul.runtime@63.9.0
+- pkg:nuget/ghul.runtime@64.2.0
+- pkg:nuget/ghul.runtime@64.2.1
+- pkg:nuget/ghul.runtime@64.3.0
+- pkg:nuget/ghul.runtime@64.6.3
+- pkg:nuget/ghul.runtime@64.9.0
 - pkg:nuget/ghul.runtime@8.0.0
 - pkg:nuget/ghul.runtime@8.1.0

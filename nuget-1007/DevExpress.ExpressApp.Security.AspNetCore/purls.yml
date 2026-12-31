@@ -19,3 +19,4 @@
 - pkg:nuget/DevExpress.ExpressApp.Security.AspNetCore@26.1.7-pre-26325
 - pkg:nuget/DevExpress.ExpressApp.Security.AspNetCore@26.2.2-beta
 - pkg:nuget/DevExpress.ExpressApp.Security.AspNetCore@26.2.3
+- pkg:nuget/DevExpress.ExpressApp.Security.AspNetCore@26.2.4-pre-26360

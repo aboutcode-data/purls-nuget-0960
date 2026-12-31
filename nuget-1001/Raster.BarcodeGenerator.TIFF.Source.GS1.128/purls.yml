@@ -27,4 +27,5 @@
 - pkg:nuget/Raster.BarcodeGenerator.TIFF.Source.GS1.128@12.3.5.76
 - pkg:nuget/Raster.BarcodeGenerator.TIFF.Source.GS1.128@12.3.5.78
 - pkg:nuget/Raster.BarcodeGenerator.TIFF.Source.GS1.128@12.3.5.8
+- pkg:nuget/Raster.BarcodeGenerator.TIFF.Source.GS1.128@12.3.5.81
 - pkg:nuget/Raster.BarcodeGenerator.TIFF.Source.GS1.128@12.3.5.9

@@ -1,3 +1,4 @@
+- pkg:nuget/Compze.Teventive.MemoryImageStateStore.MySql@0.125.0-alpha
 - pkg:nuget/Compze.Teventive.MemoryImageStateStore.MySql@0.2.3-alpha
 - pkg:nuget/Compze.Teventive.MemoryImageStateStore.MySql@0.3.0-alpha
 - pkg:nuget/Compze.Teventive.MemoryImageStateStore.MySql@0.3.10-alpha

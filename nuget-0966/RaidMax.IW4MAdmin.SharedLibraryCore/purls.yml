@@ -82,3 +82,4 @@
 - pkg:nuget/RaidMax.IW4MAdmin.SharedLibraryCore@2024.8.5.1-preview
 - pkg:nuget/RaidMax.IW4MAdmin.SharedLibraryCore@2024.9.7.1-preview
 - pkg:nuget/RaidMax.IW4MAdmin.SharedLibraryCore@2025.5.24.1-preview
+- pkg:nuget/RaidMax.IW4MAdmin.SharedLibraryCore@2026.12.31.1-preview

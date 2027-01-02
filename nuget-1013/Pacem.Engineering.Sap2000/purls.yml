@@ -13,3 +13,4 @@
 - pkg:nuget/Pacem.Engineering.Sap2000@1.1.0
 - pkg:nuget/Pacem.Engineering.Sap2000@1.1.1-bessel
 - pkg:nuget/Pacem.Engineering.Sap2000@2.0.0-alpoge
+- pkg:nuget/Pacem.Engineering.Sap2000@2.0.1-bernini

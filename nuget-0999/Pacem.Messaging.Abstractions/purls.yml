@@ -14,3 +14,4 @@
 - pkg:nuget/Pacem.Messaging.Abstractions@1.1.0
 - pkg:nuget/Pacem.Messaging.Abstractions@1.1.1-bessel
 - pkg:nuget/Pacem.Messaging.Abstractions@2.0.0-alpoge
+- pkg:nuget/Pacem.Messaging.Abstractions@2.0.1-bernini

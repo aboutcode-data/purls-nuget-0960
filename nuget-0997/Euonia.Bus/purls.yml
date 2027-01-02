@@ -8,6 +8,7 @@
 - pkg:nuget/Euonia.Bus@2026.4.5
 - pkg:nuget/Euonia.Bus@2026.4.7
 - pkg:nuget/Euonia.Bus@2026.6.0
+- pkg:nuget/Euonia.Bus@2027.1.1
 - pkg:nuget/Euonia.Bus@6.0.500
 - pkg:nuget/Euonia.Bus@6.0.510
 - pkg:nuget/Euonia.Bus@6.0.550

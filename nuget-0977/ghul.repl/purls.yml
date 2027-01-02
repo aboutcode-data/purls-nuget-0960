@@ -37,7 +37,10 @@
 - pkg:nuget/ghul.repl@13.12.0
 - pkg:nuget/ghul.repl@13.13.0
 - pkg:nuget/ghul.repl@13.13.1
+- pkg:nuget/ghul.repl@13.15.1
 - pkg:nuget/ghul.repl@13.8.0
+- pkg:nuget/ghul.repl@14.0.0
+- pkg:nuget/ghul.repl@14.1.0
 - pkg:nuget/ghul.repl@3.0.1
 - pkg:nuget/ghul.repl@3.1.0
 - pkg:nuget/ghul.repl@9.1.1

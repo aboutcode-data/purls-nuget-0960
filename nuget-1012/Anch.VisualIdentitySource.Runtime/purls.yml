@@ -11,3 +11,4 @@
 - pkg:nuget/Anch.VisualIdentitySource.Runtime@3.7.5
 - pkg:nuget/Anch.VisualIdentitySource.Runtime@3.8.5
 - pkg:nuget/Anch.VisualIdentitySource.Runtime@3.8.9
+- pkg:nuget/Anch.VisualIdentitySource.Runtime@4.1.0

@@ -164,4 +164,6 @@
 - pkg:nuget/CarinaStudio.AppBase.AutoUpdate@2.2.9.403-preview
 - pkg:nuget/CarinaStudio.AppBase.AutoUpdate@2.3.3.722
 - pkg:nuget/CarinaStudio.AppBase.AutoUpdate@2.4.10.1101
+- pkg:nuget/CarinaStudio.AppBase.AutoUpdate@2.4.16.102
+- pkg:nuget/CarinaStudio.AppBase.AutoUpdate@2.4.17.102
 - pkg:nuget/CarinaStudio.AppBase.AutoUpdate@2.4.4.722-preview
